@@ -1,0 +1,38 @@
+<div>
+  <div class="relative m:sticky m:top-28">
+    <div class="projectImage aspect-square m:aspect-auto w-full bg-sand-darker">
+      <div id="project_img_content" class="h-full w-full aspect-square s:aspect-video m:aspect-[var(--width)/var(--height)] relative m:max-h-[calc(100svh-8rem)] m:h-[800px] mx-auto">
+        <img style="--width: {{ width }}; --height: {{ height }};" id="imageSource" class="max-h-full mx-auto s:aspect-auto max-w-full absolute top-0 left-0 object-contain h-full w-full z-2 mix-blend-overlay filter contrast-[0.3]" src="/assets/products/{{ product_code }}/background.png" data-productcode="{{ product_code }}" data-projectid="{{ project_id }}" title="">
+        {% for piece in 1..zones %}
+          <img style="--width: {{ width }}; --height: {{ height }};" class="max-h-full mx-auto s:aspect-auto max-w-full customImage absolute z-1 top-0 left-0 object-contain h-full w-full" src="/assets/products/{{ product_code }}/background.png" alt="pieces_{{ piece }}" data-piece="{{ piece }}">
+        {% endfor %}
+      </div>
+    </div>
+    {# Download buttons #}
+    <div class="hidden l:flex flex-wrap justify-start items-center gap-6">
+      {% include '@components/button.twig' with {
+        label: 'Télécharger la fiche pdf',
+        icon: 'download',
+        variant: 'link'
+      } %}
+      {% include '@components/button.twig' with {
+        label: 'Télécharger les visuels',
+        icon: 'download',
+        variant: 'link'
+      } %}
+    </div>
+    <div class="flex l:hidden justify-end items-center gap-6 px-4">
+      {% include '@components/button.twig' with {
+        label: 'Fiche PDF',
+        icon: 'download',
+        variant: 'link'
+      } %}
+      {% include '@components/button.twig' with {
+        label: 'VISUELS',
+        icon: 'download',
+        variant: 'link'
+      } %}
+    </div>
+  </div>
+</div>
+

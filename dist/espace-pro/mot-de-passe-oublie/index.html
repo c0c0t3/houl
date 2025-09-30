@@ -1,0 +1,3568 @@
+
+              <!-- BEGIN @layouts//default.twig -->
+              
+<!DOCTYPE html>
+<html  class="group/html is-on-top bg-sand">
+  <head>
+              <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>@studiometa/webpack-config</title>
+                                  <link href="/vendors.css" rel="stylesheet"><link href="/styles.css" rel="stylesheet"></head>
+  <body  class="grid grid-rows-[auto_1fr] min-h-[100svh]">
+    
+    <nav data-component="Menu" class="z-[9999999] fixed left-4 bottom-4">
+      
+              <!-- BEGIN @components//button.twig -->
+              
+
+
+
+
+
+
+
+
+
+<button type="button" data-component="MenuBtn" class="btn ">
+                                  <span>DEV</span>
+            
+</button>
+              <!-- END @components//button.twig -->
+                  <ul data-component="MenuList"
+        data-option-enter-from="hidden"
+        data-option-leave-to="hidden"
+        class="absolute bottom-full hidden w-[min-content] mb-4 p-4 rounded bg-white border max-h-[calc(100svh-10rem)] overflow-y-auto">
+                  <li class="whitespace-nowrap"><a href="/">/</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/resultats-recherche.html">/shop/resultats-recherche.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/produit2.html">/shop/produit2.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/produit1.html">/shop/produit1.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/collection2.html">/shop/collection2.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/collection.html">/shop/collection.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/collection-svp.html">/shop/collection-svp.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/categorie.html">/shop/categorie.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/shop/c/produit-svp.html">/shop/c/produit-svp.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/points-de-vente/">/points-de-vente/</a></li>
+                  <li class="whitespace-nowrap"><a href="/inscription/">/inscription/</a></li>
+                  <li class="whitespace-nowrap"><a href="/homepage/">/homepage/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/">/espace-pro/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/projets-svp/">/espace-pro/projets-svp/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/mot-de-passe-oublie/">/espace-pro/mot-de-passe-oublie/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/liste-envies/">/espace-pro/liste-envies/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/documents/">/espace-pro/documents/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/compte/">/espace-pro/compte/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/compte/paramètres/">/espace-pro/compte/paramètres/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/compte/infos/">/espace-pro/compte/infos/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/compte/commandes-et-devis/">/espace-pro/compte/commandes-et-devis/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/compte/commandes-et-devis/regler-facture/">/espace-pro/compte/commandes-et-devis/regler-facture/</a></li>
+                  <li class="whitespace-nowrap"><a href="/espace-pro/compte/commandes-et-devis/5625191/">/espace-pro/compte/commandes-et-devis/5625191/</a></li>
+                  <li class="whitespace-nowrap"><a href="/contact/">/contact/</a></li>
+                  <li class="whitespace-nowrap"><a href="/cms/page/">/cms/page/</a></li>
+                  <li class="whitespace-nowrap"><a href="/checkout/4-validation.html">/checkout/4-validation.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/checkout/3-paiement.html">/checkout/3-paiement.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/checkout/2-livraison.html">/checkout/2-livraison.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/checkout/1-panier.html">/checkout/1-panier.html</a></li>
+                  <li class="whitespace-nowrap"><a href="/actualites/">/actualites/</a></li>
+                  <li class="whitespace-nowrap"><a href="/actualites/post/">/actualites/post/</a></li>
+                  <li class="whitespace-nowrap"><a href="/activation/">/activation/</a></li>
+              </ul>
+    </nav>
+
+    <script>
+      
+      window.markerConfig = {
+        project: '684fec4a1492a47b286314ca',
+        source: 'snippet'
+      };
+
+      !function(e,r,a){if(!e.__Marker){e.__Marker={};var t=[],n={__cs:t};["show","hide","isVisible","capture","cancelCapture","unload","reload","isExtensionInstalled","setReporter","clearReporter","setCustomData","on","off"].forEach(function(e){n[e]=function(){var r=Array.prototype.slice.call(arguments);r.unshift(e),t.push(r)}}),e.Marker=n;var s=r.createElement("script");s.async=1,s.src="https://edge.marker.io/latest/shim.js";var i=r.getElementsByTagName("script")[0];i.parentNode.insertBefore(s,i)}}(window,document);
+      
+    </script>
+    
+
+          
+  
+              <!-- BEGIN @components//ui/header/header.twig -->
+              <header data-component="Header"
+  class="sticky top-0 z-20 s:py-4 s:container s:pointer-events-none max-s:group-[&.is-home]/html:-top-4">
+  <div data-ref="innerHeader"
+    class="flex items-center justify-between relative grid grid-cols-[1fr_auto_1fr] py-2 max-s:group-[&.is-home]/html:pt-6 s:py-4 px-4 s:px-6 s:ring-1 s:ring-brown/20 bg-sand text-gray max-s:before:absolute max-s:before:inset-x-0 max-s:before:bottom-0 max-s:before:h-px max-s:before:w-full max-s:before:bg-brown/20 max-s:group-[&.is-on-top.is-home]/html:before:hidden group-[&.is-on-top.is-home]/html:ring-0 group-[&.is-on-top.is-home]/html:bg-transparent group-[&.is-on-top.is-home]/html:text-white transition-colors duration-300 ease-out-quad s:pointer-events-auto group">
+    
+              <!-- BEGIN @components//ui/header/header-nav.twig -->
+              
+
+
+<nav data-ref="megaMenu"
+  class="fixed z-50 inset-0 bg-purple-light text-white transition-all delay-200 duration-500 ease-in-out pointer-events-none opacity-0 -translate-x-1/4 group group-open:opacity-100 group-open:pointer-events-auto group-open:-translate-x-0">
+  
+  <div class="megamenu_background-images hidden s:block absolute z-0 inset-0 pointer-events-none">
+    <img src="/assets/projet1.jpg"
+      alt=""
+      class="absolute scale top-0 left-0 w-full h-full object-cover" />
+          <img data-ref="ImageSection[]"
+        data-image="section-1"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/history.jpg"
+        alt="Passementerie" />
+          <img data-ref="ImageSection[]"
+        data-image="section-2"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/hero.jpg"
+        alt="Tringlerie" />
+          <img data-ref="ImageSection[]"
+        data-image="section-3"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/cat.jpg"
+        alt="Tissus" />
+          <img data-ref="ImageSection[]"
+        data-image="section-4"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/hero.jpg"
+        alt="Fournitures" />
+          <img data-ref="ImageSection[]"
+        data-image="section-5"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/projet1.jpg"
+        alt="Nos designers" />
+          <img data-ref="ImageSection[]"
+        data-image="section-6"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/projet2.jpg"
+        alt="Inspirations" />
+          <img data-ref="ImageSection[]"
+        data-image="section-7"
+        class="opacity-0 absolute top-0 left-0 w-full h-full object-cover transition-all duration-500 ease-in-out scale-110"
+        src="/assets/history2.jpg"
+        alt="Sur-mesure" />
+      </div>
+
+  
+  <div class="megamenu_menu absolute flex flex-col justify-between z-10 top-0 left-0 h-dvh w-screen s:w-1/2 max-w-xl xl:max-w-2xl pt-0 s:pt-28 pb-8 s:pb-14 after:absolute after:inset-0 after:bg-purple-light after:-z-1 -translate-x-full group-open:translate-x-0 group-open:opacity-100 transition-all duration-700 ease--out">
+    
+    <div class="flex-1 divide-y divide-white/20">
+      
+      <button data-ref="btnCloseMenu"
+        class="relative py-4 s:py-0 s:absolute z-20 s:top-8 s:left-8 text-6xl flex items-center gap-4">
+        <img class="rotate-45" src="/assets/plus.svg" aria-label="fermer le menu" />
+        <span class="hidden s:block font-sans text-sm uppercase font-medium">Fermer</span>
+      </button>
+
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-1"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <div data-ref="btnOpenSubMenu[]"
+              class="first-panel flex items-center justify-between cursor-pointer">
+              <span class="font-serif uppercase text-2xl s:text-4xl">Passementerie</span>
+
+              
+                <button class="text-6xl" data-section="section-1">
+                  <div class="w-10 h-10 relative parent-is-active:rotate-180 transition-transform duration-500">
+                    <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white"></span>
+                    <span class="absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white transition-all duration-200 parent-is-active:opacity-0"></span>
+                  </div>
+                </button>
+
+            </div>
+
+            <div data-simplebar class="second-panel absolute bottom-0 left-0 top-0 overflow-y-auto h-full w-full xl:w-3/4 bg-purple px-4 py-28 s:px-12 pointer-events-none opacity-0 z-1 s:-z-1 -translate-x-8 transition-all duration-300 ease-in-out parent-is-active:opacity-100 parent-is-active:pointer-events-auto parent-is-active:translate-x-0 s:parent-is-active:left-full"
+              data-ref="subMenu[]"
+              data-submenu="section-1">
+              <button data-ref="backButton"
+                class="s:hidden mb-2 text-sm uppercase font-medium text-white flex items-center gap-2">
+                <svg class="size-4"
+                  viewBox="0 0 18 19"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 14.5741L3.9375 9.51163M3.9375 9.51163L9 4.44913M3.9375 9.51163H14.0625"
+                    stroke="white"
+                    stroke-linecap="square"
+                    stroke-linejoin="round" />
+                </svg>Retour au menu
+              </button>
+
+                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Categories passementerie</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Accessoires
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Agréments
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Câbles
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Double cordes & passepoils
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Echantillonnage
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Embrasses
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Franges
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Galons
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Glands de clé
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Lézards
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Collections</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="/shop/collection.html">
+                              collection 1
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="/shop/collection.html">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        <span class="inline-block text-xs group-hover/link:no-underline uppercase font-medium text-purple rounded bg-brown-light px-2 py-1 -my-2">new</span>
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 1
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        <span class="inline-block text-xs group-hover/link:no-underline uppercase font-medium text-purple rounded bg-brown-light px-2 py-1 -my-2">custom</span>
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 1
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                                                                                          
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="[&amp;&gt;svg]:size-4 text-purple rounded bg-brown-light px-2 py-1 -my-2 icon icon--icon-fire" aria-hidden>
+        
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg viewBox="-3 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns">
+
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" sketch:type="MSPage">
+        <g id="Icon-Set" sketch:type="MSLayerGroup" transform="translate(-415.000000, -411.000000)" fill="currentColor">
+            <path d="M428.5,441 C422.148,441 417,435.641 417,429.625 C417,428.228 417.031,427.094 418,426 C417.895,426.634 419.397,432.055 424.305,431.771 C424.092,427.652 422.978,417.561 428.152,414.073 C427.695,419.557 429.038,426.924 435.029,428 C434.686,425.801 434.727,422.143 436.267,421.467 C436.433,424.836 438.924,426.914 438.924,430.152 C438.924,436.016 433.251,441 428.5,441 L428.5,441 Z M437.905,417.953 C433.52,419.203 432.717,422.748 433,425 C429.872,421.322 430,417.093 430,411 C419.968,414.783 422.301,425.688 422,429 C419.477,426.935 419,422 419,422 C416.336,423.371 415,427.031 415,430 C415,437.18 420.82,443 428,443 C435.18,443 441,437.18 441,430 C441,425.733 437.867,423.765 437.905,417.953 L437.905,417.953 Z" id="fire-2" sketch:type="MSShapeGroup"></path>
+        </g>
+    </g>
+</svg>
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                                                        
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 1
+                            </a>
+
+                            
+                                                                                          
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="[&amp;&gt;svg]:size-4 text-purple rounded bg-brown-light px-2 py-1 -my-2 icon icon--icon-fire" aria-hidden>
+        
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg viewBox="-3 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns">
+
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" sketch:type="MSPage">
+        <g id="Icon-Set" sketch:type="MSLayerGroup" transform="translate(-415.000000, -411.000000)" fill="currentColor">
+            <path d="M428.5,441 C422.148,441 417,435.641 417,429.625 C417,428.228 417.031,427.094 418,426 C417.895,426.634 419.397,432.055 424.305,431.771 C424.092,427.652 422.978,417.561 428.152,414.073 C427.695,419.557 429.038,426.924 435.029,428 C434.686,425.801 434.727,422.143 436.267,421.467 C436.433,424.836 438.924,426.914 438.924,430.152 C438.924,436.016 433.251,441 428.5,441 L428.5,441 Z M437.905,417.953 C433.52,419.203 432.717,422.748 433,425 C429.872,421.322 430,417.093 430,411 C419.968,414.783 422.301,425.688 422,429 C419.477,426.935 419,422 419,422 C416.336,423.371 415,427.031 415,430 C415,437.18 420.82,443 428,443 C435.18,443 441,437.18 441,430 C441,425.733 437.867,423.765 437.905,417.953 L437.905,417.953 Z" id="fire-2" sketch:type="MSShapeGroup"></path>
+        </g>
+    </g>
+</svg>
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                                                        
+                            
+                            
+                                                        <span class="inline-block text-xs group-hover/link:no-underline uppercase font-medium text-purple rounded bg-brown-light px-2 py-1 -my-2">new</span>
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Stylisez votre intérieur
+                    </a>
+                  </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Les fins de série
+                    </a>
+                  </div>
+                                          </div>
+                  </div>
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-2"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <div data-ref="btnOpenSubMenu[]"
+              class="first-panel flex items-center justify-between cursor-pointer">
+              <span class="font-serif uppercase text-2xl s:text-4xl">Tringlerie</span>
+
+              
+                <button class="text-6xl" data-section="section-2">
+                  <div class="w-10 h-10 relative parent-is-active:rotate-180 transition-transform duration-500">
+                    <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white"></span>
+                    <span class="absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white transition-all duration-200 parent-is-active:opacity-0"></span>
+                  </div>
+                </button>
+
+            </div>
+
+            <div data-simplebar class="second-panel absolute bottom-0 left-0 top-0 overflow-y-auto h-full w-full xl:w-3/4 bg-purple px-4 py-28 s:px-12 pointer-events-none opacity-0 z-1 s:-z-1 -translate-x-8 transition-all duration-300 ease-in-out parent-is-active:opacity-100 parent-is-active:pointer-events-auto parent-is-active:translate-x-0 s:parent-is-active:left-full"
+              data-ref="subMenu[]"
+              data-submenu="section-2">
+              <button data-ref="backButton"
+                class="s:hidden mb-2 text-sm uppercase font-medium text-white flex items-center gap-2">
+                <svg class="size-4"
+                  viewBox="0 0 18 19"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 14.5741L3.9375 9.51163M3.9375 9.51163L9 4.44913M3.9375 9.51163H14.0625"
+                    stroke="white"
+                    stroke-linecap="square"
+                    stroke-linejoin="round" />
+                </svg>Retour au menu
+              </button>
+
+                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Categories tringlerie</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Accessoires
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Agréments
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Câbles
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Double cordes & passepoils
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Echantillonnage
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Embrasses
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Franges
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Galons
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Glands de clé
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Lézards
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Collections</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 1
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Stylisez votre intérieur
+                    </a>
+                  </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Les fins de série
+                    </a>
+                  </div>
+                                          </div>
+                  </div>
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-3"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <div data-ref="btnOpenSubMenu[]"
+              class="first-panel flex items-center justify-between cursor-pointer">
+              <span class="font-serif uppercase text-2xl s:text-4xl">Tissus</span>
+
+              
+                <button class="text-6xl" data-section="section-3">
+                  <div class="w-10 h-10 relative parent-is-active:rotate-180 transition-transform duration-500">
+                    <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white"></span>
+                    <span class="absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white transition-all duration-200 parent-is-active:opacity-0"></span>
+                  </div>
+                </button>
+
+            </div>
+
+            <div data-simplebar class="second-panel absolute bottom-0 left-0 top-0 overflow-y-auto h-full w-full xl:w-3/4 bg-purple px-4 py-28 s:px-12 pointer-events-none opacity-0 z-1 s:-z-1 -translate-x-8 transition-all duration-300 ease-in-out parent-is-active:opacity-100 parent-is-active:pointer-events-auto parent-is-active:translate-x-0 s:parent-is-active:left-full"
+              data-ref="subMenu[]"
+              data-submenu="section-3">
+              <button data-ref="backButton"
+                class="s:hidden mb-2 text-sm uppercase font-medium text-white flex items-center gap-2">
+                <svg class="size-4"
+                  viewBox="0 0 18 19"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 14.5741L3.9375 9.51163M3.9375 9.51163L9 4.44913M3.9375 9.51163H14.0625"
+                    stroke="white"
+                    stroke-linecap="square"
+                    stroke-linejoin="round" />
+                </svg>Retour au menu
+              </button>
+
+                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Categories tringlerie</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Accessoires
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Agréments
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Câbles
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Double cordes & passepoils
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Echantillonnage
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Embrasses
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Franges
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Galons
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Glands de clé
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Lézards
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Collections</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 1
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Stylisez votre intérieur
+                    </a>
+                  </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Les fins de série
+                    </a>
+                  </div>
+                                          </div>
+                  </div>
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-4"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <div data-ref="btnOpenSubMenu[]"
+              class="first-panel flex items-center justify-between cursor-pointer">
+              <span class="font-serif uppercase text-2xl s:text-4xl">Fournitures</span>
+
+              
+                <button class="text-6xl" data-section="section-4">
+                  <div class="w-10 h-10 relative parent-is-active:rotate-180 transition-transform duration-500">
+                    <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white"></span>
+                    <span class="absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white transition-all duration-200 parent-is-active:opacity-0"></span>
+                  </div>
+                </button>
+
+            </div>
+
+            <div data-simplebar class="second-panel absolute bottom-0 left-0 top-0 overflow-y-auto h-full w-full xl:w-3/4 bg-purple px-4 py-28 s:px-12 pointer-events-none opacity-0 z-1 s:-z-1 -translate-x-8 transition-all duration-300 ease-in-out parent-is-active:opacity-100 parent-is-active:pointer-events-auto parent-is-active:translate-x-0 s:parent-is-active:left-full"
+              data-ref="subMenu[]"
+              data-submenu="section-4">
+              <button data-ref="backButton"
+                class="s:hidden mb-2 text-sm uppercase font-medium text-white flex items-center gap-2">
+                <svg class="size-4"
+                  viewBox="0 0 18 19"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 14.5741L3.9375 9.51163M3.9375 9.51163L9 4.44913M3.9375 9.51163H14.0625"
+                    stroke="white"
+                    stroke-linecap="square"
+                    stroke-linejoin="round" />
+                </svg>Retour au menu
+              </button>
+
+                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Categories tringlerie</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Accessoires
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Agréments
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Câbles
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Double cordes & passepoils
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Echantillonnage
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Embrasses
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Franges
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Galons
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Glands de clé
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Lézards
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">Collections</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 1
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 2
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 3
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              collection 4
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Stylisez votre intérieur
+                    </a>
+                  </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Les fins de série
+                    </a>
+                  </div>
+                                          </div>
+                  </div>
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-5"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <div data-ref="btnOpenSubMenu[]"
+              class="first-panel flex items-center justify-between cursor-pointer">
+              <span class="font-serif uppercase text-base s:text-2xl">Nos designers</span>
+
+              
+                <button class="text-6xl" data-section="section-5">
+                  <div class="w-8 h-8 mr-1 relative parent-is-active:rotate-180 transition-transform duration-500">
+                    <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white"></span>
+                    <span class="absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-3/5 h-px bg-white transition-all duration-200 parent-is-active:opacity-0"></span>
+                  </div>
+                </button>
+
+            </div>
+
+            <div data-simplebar class="second-panel absolute bottom-0 left-0 top-0 overflow-y-auto h-full w-full xl:w-3/4 bg-purple px-4 py-28 s:px-12 pointer-events-none opacity-0 z-1 s:-z-1 -translate-x-8 transition-all duration-300 ease-in-out parent-is-active:opacity-100 parent-is-active:pointer-events-auto parent-is-active:translate-x-0 s:parent-is-active:left-full"
+              data-ref="subMenu[]"
+              data-submenu="section-5">
+              <button data-ref="backButton"
+                class="s:hidden mb-2 text-sm uppercase font-medium text-white flex items-center gap-2">
+                <svg class="size-4"
+                  viewBox="0 0 18 19"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 14.5741L3.9375 9.51163M3.9375 9.51163L9 4.44913M3.9375 9.51163H14.0625"
+                    stroke="white"
+                    stroke-linecap="square"
+                    stroke-linejoin="round" />
+                </svg>Retour au menu
+              </button>
+
+                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">En france</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Yohann
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Micakel
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              titouan
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Alain
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    
+                                        
+                    
+              <!-- BEGIN @components//ui/accordion-item.twig -->
+              
+
+<div  data-component="AccordionItem">
+  <button  class="w-full flex justify-between items-center tracking-wide group/accordionitem" data-ref="accordionButton" type="button">
+    <span class="group-hover/accordionitem:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase font-medium text-brown-light">à l'international</span>
+                                <div data-ref="accordionButtonIcon"
+                        class="accordion-button-icon w-6 h-6 relative transition-transform duration-500">
+                        <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+                        <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+                      </div>
+                    
+      </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                              <ul class="text-sm uppercase font-medium pb-6">
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Philippe Starck
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Micakel
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              titouan
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                                  <li class="flex gap-2 items-center leading-none py-2 relative">
+                            <a class="hover:underline" href="#">
+                              Alain
+                            </a>
+
+                            
+                            
+                            
+                                                        
+                          </li>
+                                              </ul>
+                    
+  </div>
+</div>
+
+              <!-- END @components//ui/accordion-item.twig -->
+                              </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Ceci est un lien de sous menu
+                    </a>
+                  </div>
+                                                                <div class="sub-menu-section__section uppercase border-b border-white/20 last:border-b-0">
+                    <a class="hover:text-white py-6 flex justify-between items-center w-full cursor-pointer text-xs uppercase tracking-wide font-medium text-brown-light"
+                      href="#">
+                      Un autre lien
+                    </a>
+                  </div>
+                                          </div>
+                  </div>
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-6"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <a class="font-serif uppercase text-base s:text-2xl" href="/inspirations">
+              Inspirations
+            </a>
+                  </div>
+              
+                                    
+        
+        <div data-ref="SectionMenu[]"
+          data-section="section-7"
+          class="menu-section py-4 px-4 s:pl-12 s:pr-8">
+                      <a class="font-serif uppercase text-base s:text-2xl" href="/sur-mesure">
+              Sur-mesure
+            </a>
+                  </div>
+          </div>
+
+    
+    <div class="flex justify-between items-end mt-6 px-4 s:px-12">
+      <div class="flex flex-1 flex-col gap-2">
+                  <a class="text-xs uppercase font-medium text-white" href="/a-propos">
+            À propos
+          </a>
+                  <a class="text-xs uppercase font-medium text-white" href="/projets-exception">
+            Projets d'exception
+          </a>
+                  <a class="text-xs uppercase font-medium text-white" href="/points-de-vente">
+            Points de vente
+          </a>
+                  <a class="text-xs uppercase font-medium text-white" href="/contact">
+            Contact
+          </a>
+              </div>
+      <div class="flex flex-1 flex-col gap-2">
+                  <a class="text-xs uppercase font-medium text-white" href="/catalogues">
+            Catalogues
+          </a>
+                  <a class="text-xs uppercase font-medium text-white" href="/actualites">
+            Actualités
+          </a>
+                <nav data-component="Menu" class="relative inline-block h-4 leading-none">
+          <button data-component="MenuBtn" class="text-xs uppercase font-medium text-white">
+            Langue et pays
+          </button>
+          <div data-component="MenuList"
+            data-option-enter-from="transform scale-95 opacity-0 pointer-events-none"
+            data-option-enter-active="transition duration-200 ease-out-expo"
+            data-option-leave-active="transition duration-200 ease-out-expo"
+            data-option-leave-to="transform scale-95 opacity-0 pointer-events-none"
+            class="z-10 w-80 absolute bottom-full mb-4 left-0 -translate-x-1/2 origin-top-left transform scale-95 opacity-0 pointer-events-none p-4 s:p-8 bg-white text-purple ring-1 ring-purple rounded-lg">
+            
+              <!-- BEGIN @components//ui/header/header-country-lang.twig -->
+              <form class="flex flex-col gap-4 m:gap-6">
+  
+              <!-- BEGIN @components//select-countries.twig -->
+              
+
+              <!-- BEGIN @components//select-choices.twig -->
+              
+
+
+<div  class="s:col-span-1 flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+      <label  class="text-sm leading-none font-medium uppercase text-purple" for="country-1076089563">Pays *</label>
+        <select data-search="true"
+    class="block w-full font-sans font-medium text-sm leading-6 border border-purple !rounded-lg bg-transparent text-purple !py-4 !px-6 focus-visible:bg-white appearance-none"
+    name="country"
+    data-component="ChoicesSelect">
+                  <option data-custom-html="<span class='fflag fflag-AT ff-sm'></span> Österreich"
+          value="AT"
+          >
+          Österreich
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-GB ff-sm'></span> Great Britain"
+          value="GB"
+          >
+          Great Britain
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-BE ff-sm'></span> België / Belgique / Belgien"
+          value="BE"
+          >
+          België / Belgique / Belgien
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-BG ff-sm'></span> България"
+          value="BG"
+          >
+          България
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-HR ff-sm'></span> Hrvatska"
+          value="HR"
+          >
+          Hrvatska
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-CY ff-sm'></span> Κύπρος"
+          value="CY"
+          >
+          Κύπρος
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-CZ ff-sm'></span> Česká republika"
+          value="CZ"
+          >
+          Česká republika
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-DK ff-sm'></span> Danmark"
+          value="DK"
+          >
+          Danmark
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-EE ff-sm'></span> Eesti"
+          value="EE"
+          >
+          Eesti
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-FI ff-sm'></span> Suomi"
+          value="FI"
+          >
+          Suomi
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-FR ff-sm'></span> France"
+          value="FR"
+          selected>
+          France
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-DE ff-sm'></span> Deutschland"
+          value="DE"
+          >
+          Deutschland
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-GR ff-sm'></span> Ελλάδα"
+          value="GR"
+          >
+          Ελλάδα
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-HU ff-sm'></span> Magyarország"
+          value="HU"
+          >
+          Magyarország
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-IE ff-sm'></span> Éire"
+          value="IE"
+          >
+          Éire
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-IT ff-sm'></span> Italia"
+          value="IT"
+          >
+          Italia
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LV ff-sm'></span> Latvija"
+          value="LV"
+          >
+          Latvija
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LT ff-sm'></span> Lietuva"
+          value="LT"
+          >
+          Lietuva
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LU ff-sm'></span> Lëtzebuerg"
+          value="LU"
+          >
+          Lëtzebuerg
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-MT ff-sm'></span> Malta"
+          value="MT"
+          >
+          Malta
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-NL ff-sm'></span> Nederland"
+          value="NL"
+          >
+          Nederland
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-PL ff-sm'></span> Polska"
+          value="PL"
+          >
+          Polska
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-PT ff-sm'></span> Portugal"
+          value="PT"
+          >
+          Portugal
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-RO ff-sm'></span> România"
+          value="RO"
+          >
+          România
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SK ff-sm'></span> Slovensko"
+          value="SK"
+          >
+          Slovensko
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SI ff-sm'></span> Slovenija"
+          value="SI"
+          >
+          Slovenija
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-ES ff-sm'></span> España"
+          value="ES"
+          >
+          España
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SE ff-sm'></span> Sverige"
+          value="SE"
+          >
+          Sverige
+        </option>
+            </select>
+  </div>
+
+              <!-- END @components//select-choices.twig -->
+            
+              <!-- END @components//select-countries.twig -->
+              
+              <!-- BEGIN @components//select-choices.twig -->
+              
+
+
+<div  class="flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+      <label  class="text-sm leading-none font-medium uppercase text-purple" for="language-818168577">Langue</label>
+        <select data-search="false"
+    class="block w-full font-sans font-medium text-sm leading-6 border border-purple !rounded-lg bg-transparent text-purple !py-4 !px-6 focus-visible:bg-white appearance-none"
+    name="language"
+    data-component="ChoicesSelect">
+                  <option value="fr" >
+          Français
+        </option>
+                        <option value="en" >
+          English
+        </option>
+                        <option value="es" >
+          Español
+        </option>
+                        <option value="it" >
+          Italiano
+        </option>
+            </select>
+  </div>
+
+              <!-- END @components//select-choices.twig -->
+              
+              <!-- BEGIN @components//button.twig -->
+              
+
+
+
+
+
+
+
+
+
+<button type="submit" class="btn ">
+                                  <span>Appliquer</span>
+            
+</button>
+              <!-- END @components//button.twig -->
+            </form>
+
+              <!-- END @components//ui/header/header-country-lang.twig -->
+                      </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</nav>
+
+              <!-- END @components//ui/header/header-nav.twig -->
+                
+              <!-- BEGIN @components//ui/header/header-left.twig -->
+              <div class="flex items-center justify-start gap-2">
+  <button data-component="BurgerMenu"
+    data-option-mode="click"
+    type="button"
+    class="relative z-2 burger-btn flex items-center focus:outline-0"
+    aria-label="Ouvrir le menu">
+    <div class="relative size-10 flex flex-col gap-2 items-center justify-center">
+      <span class="w-8 m:w-10 h-px bg-current"></span>
+      <span class="w-8 m:w-10 h-px bg-current"></span>
+    </div>
+    <span class="relative uppercase text-sm">
+      <span data-ref="OpenLabel" class="pl-4 hidden m:block">Menu</span>
+      <span data-ref="CloseLabel" class="pl-4 hidden">Fermer</span>
+    </span>
+  </button>
+
+  
+  <button data-component="Action"
+    data-option-target="Panel(#searchbox)"
+    data-option-effect="target.open()"
+    type="button"
+    title="Recherche"
+    class="w-10 block m:hidden">
+    
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="size-10 block [&amp;&gt;svg]:size-full icon icon--icon-search-">
+        <svg viewBox="0 0 39 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16.333" cy="17.6663" r="6.571" transform="rotate(45 16.333 17.6663)" stroke="currentColor"/>
+<line x1="20.9292" y1="22.2625" x2="28.0003" y2="29.3336" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                <span class="sr-only">Imprimer</span>
+  </button>
+  <div class="search_mobile flex items-center justify-center m:hidden"></div>
+</div>
+
+              <!-- END @components//ui/header/header-left.twig -->
+                <a href="/"
+      class="group/link flex justify-center items-center -m-2 s:-m-4 p-2 s:p-4 hover:opacity-75 transition-opacity duration-300 ease-out-quad">
+      
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block h-12 s:h-[3.125rem] w-auto group-[&amp;.is-on-top.is-home]/html:scale-[1.4] transition-transform duration-300 ease-out-quad [&amp;&gt;svg]:w-auto [&amp;&gt;svg]:h-full icon icon--logo-houles">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" width="86" height="50" viewBox="0 0 86 50"><g fill="currentColor" clip-path="url(#a)"><path d="M44.108 3.978c-.233.262-.626.37-.809.705-.172.313-.188.742-.174 1.09.552-.23 1.384-.422 1.63-1.03.246-.607-.246-.505-.463-.992-.127-.282-.114-.609-.261-.883-.234-.163-1.415.112-1.769.126-.123.005-.237.056-.203-.12.388-.467.791-.893 1.273-1.265.271-.21 1.257-.748 1.35-.86.155-.192.01-.44.162-.574.285-.25 1.708-.235 2.014.038.24.21.041.582.132.728.015.024.384.186.504.274.68.496 1.348 1.175 1.53 2.028l-1.886-.164c.002.216.03.427-.061.633-.173.399-.636.176-.376 1.07.244.838 1.175.655 1.62 1.164.435.497.546 1.74 1.276 2.119V5.083c0-.08-.275-.58-.357-.666l-.71-.437h5.084c-.301.21-.984.7-.984 1.103v5.76c.228.076.738-.196.866-.006.024.036.121.785.116.858-.012.18-.205.332-.164.562.01.061.152.058.193.153.27.628-.622.86-.752.332-.053-.214.243-.698-.258-.757v8.946c0 .196.328.604.497.73.17.126.525.142.487.373h-5.083c-.047-.225.286-.2.469-.31.38-.23.552-.607.596-1.04l.007-7.261c-.8-.136-.02-.934-.66-1.113-.31.437.034.548.05.774.024.378-.397.528-.706.37a5.929 5.929 0 0 1-.27 1.977c-.18.572-.528 1.003-.753 1.537-.251.598-.34 1.21-.557 1.815-.316.88-.947 1.557-.795 2.548.026.165.37.815.323.863l-.94-.654c-.198.05-.375.948-.78.817.044-.718.313-1.351.25-2.086-.032-.36-.194-.703-.24-1.07-.113-.873.003-1.761-.275-2.585-.125-.37-.376-.742-.497-1.139-.197-.641-.171-1.28-.326-1.879-.035-.13-.19-.235-.212-.367-.035-.206.33-.705.11-1.005l-.208.283.005 8.255c.074.724.272.754.795 1.085.084.052.145-.009.106.183h-4.92c-.05-.235.226-.163.407-.289.24-.167.458-.44.487-.739l.007-7.794c-.024-.024-.454.16-.615-.163-.16-.324.376-.756-.082-1.144l-.35.448c.417.38-.121.995-.506.652-.45-.404.327-.755-.005-1.263-.524.284-.313.408-.33.77-.027.581-.883.457-.818-.074.022-.188.42-.472.248-.86-.614.167-.371.441-.407.771-.048.444-.888.416-.825-.156.02-.18.424-.477.248-.86-.597.223-.228.708-.404.945-.249.338-.67.071-.738.122l-5.106 8.27c-.166.328-.024.867.264 1.08.158.116.414.089.49.288h-2.95l1.152-.855 5.735-8.99c-.287-.051-.473-.113-.557-.42-.024-.263.43-.4.31-.872-.016-.063-.161-.053-.168-.104-.019-.13.4-.926.521-.92l1.006.31.163-.07c.926-1.538 1.977-3.014 2.889-4.558.203-.343.716-.94.34-1.286-.142-.13-.42-.123-.487-.29h5.083l.002-.003ZM45.14.226c-.314.1-.073.697.284.446.201-.14.072-.56-.284-.446Zm.523.81c-.969-.103-1.874.513-2.46 1.224.403.08.71-.21 1.047-.303.607-.165 1.433-.018 1.411-.92h.002Zm1.23.49c-.097-.25-.333-.27-.574-.243v.246h.574v-.002Zm-.492.328c.02-.293-.297-.257-.492-.245v.245h.492Zm-.437.44c-.228-.127-1.207-.23-1.278.02-.087.299.45 1.432.873 1.487.75-.078.765-.87 1.004-1.418l-.19-.112c-.34.316-.324.07-.41.022v.001Zm.416 1.58c.176-.17.241-.785.267-1.04l-.572.941c.007.211.177.225.306.099Zm.431-.06-.041-.326c-.126.088-.144.175-.123.326h.164Zm-.902.082h-.49l.133.235h.224l.133-.235Zm.492.409-.24-.04.076-.205-.531.323-.533-.242c.087.35.285 1.062.736.817l-.355.235-.463-.48.486 1.027.498-.128c.027.133-.111.284-.222.315-.467.13-.552-.569-.759-.768-.279-.269-.531-.044-.166.095v.276l-.246-.163c-.084.555.383.575.554.754.072.076.077.267.148.383.347.56.846.053.937-.402-.28.303-.858.625-.819-.082.137-.02.09.208.207.246.282.086.829-.79.926-1.04l.019-.138-.159-.084.067-.24-.246-.178.085-.28v-.001Zm-6.395 4.902V5.285l-3.198 5.023c-.005.089 1.568.419 1.75.357.038-.013.5-.548.536-.61.135-.244.126-.583.276-.828l.636-.018v-.002ZM47.14 5.53l-.248-.046L46.322 7c.174.038.186-.088.26-.189.124-.17.667-1.144.56-1.28h-.002Zm-3.935.613v2.41c.494-.053.36-.902.865-.982.475-.075.432.162.615.278.13.081.442.115.483.263-.213.397-.054.405-.003.795-.425.213-.205.368-.279.542-.042.1-.264.195-.281.3-.014.09.12.17.128.234.013.131-.713.88-.79 1.144-.063.213.26.13.368.039.21-.177 1.194-2.036 1.31-2.37.458-1.319-.482-.96-.613-1.346l.164-.081c-.077-.123-.255-.162-.33-.266-.114-.158-.212-.718-.256-.746-.067-.04-.24.012-.337-.028-.31-.133-.613-.58-1.045-.188l.001.002Zm1.955.218-.314-.014c-.23.215 1.13 1.656 1.228.572-.427.235-.8-.16-.914-.558Zm3.127 1.293c-.182.812.283.642.575 1.02.198.255.122.49.255.727.169.305.442.318.487-.07.065-.568-.236-.546-.484-.916-.282-.42-.564-1.826-1.12-1.82-.216.15-.496.105-.721.176-.195.061-.207.298-.305.356-.11.066-.273-.096-.41-.012-.152.092-.16.497-.263.6-.077.077-.287.047-.314.154-.16.451 1.273 3.31 1.45 3.368a.473.473 0 0 0 .23.006c.076-.052.13-.082.119-.188-.016-.17-.87-1.203-.974-1.482l.408.083-.408-.328c-.058-.174.14-.102.156-.128.133-.197-.322-.165-.24-.403h.328l-.047-.412.375-.08-.162-.45c.075-.172.27-.04.331-.083.066-.043.06-.186.08-.2.026-.021.469.242.652.08l.002.002Zm-5.082 1.267v2.328c.096-.013.243.033.316-.012.08-.047.54-1.52.672-1.74-.287-.256-.183-.981-.661-.828-.075.024-.31.194-.327.254V8.92Zm4.847 2.318h1.413c.516-.67-.299-.962-.683-1.421-.157-.19-.639-1.132-.78-1.101-.542.87-.182 1.63.052 2.52l-.002.002Zm-8.455-1.215c-.106-.107-.774.46-.654.57.365-.1.663-.13.654-.57Zm.24.17c-.189-.12-.187.25-.326.357-.15.118-.468.033-.404.29l.902.082c.029-.201.012-.615-.17-.729h-.001Zm7.303 1.137c-.104-.368-.138-.934-.654-.693-.104.05-.205.264-.3.281-.14.024-.216-.206-.329-.228-.128-.026-.294.21-.545.141-.133-.035-.214-.267-.345-.233-.015.177-.354.426-.364.455-.034.105.048.28.116.28h2.42l.001-.003Zm-12.214 0 .408-.204-.406-.204v.408h-.002Zm.654-.163c-.131-.147-.38.398-.326.49.11-.03.383-.427.326-.49Zm.412.49c.17-.066.275-.223.244-.409-.036-.075-.292.351-.244.409Zm1.228-.162-.492-.082.038.41.21.042.243-.37h.001Zm.983.162-.49-.082v.49c.179.104.59-.325.49-.408Zm.984.163-.574-.081.082.572c.114.12.447-.394.492-.489v-.002Zm.81.176-.48-.094.176.56.316.012-.012-.478Zm13.374-.094h-.41l.087.322h.236l.087-.322Zm-3.772.327h-.327l.082.408c.255.02.265-.213.245-.408Zm-4.673.082h-.327v.49c.216.076.395-.426.327-.49Zm.984 1.307c-.234.046-.58-.058-.644-.305-.062-.231.326-.606-.012-1.002-.704.418.38 1.314-.733 1.31.022.574-.044 1.183-.002 1.752.034.46.23 1.016.245 1.472.01.301-.214.706-.007 1.049 1.276.534.813-1.298.82-1.948.003-.347.471-2.2.335-2.328h-.002Zm0-1.307h-.492c.073.64.444.636.492 0Zm.984 0h-.492l.094.394h.306l.092-.394Zm1.885 0h-.493l.166.408c.13.095.364-.276.327-.409Zm-2.543.081c-.53.116-.182.516-.167.698.072.854.215 2.116.167 2.936-.029.484-.623 2.009.205 2.012.576.002.38-.713.467-1.013.037-.127.225-.22.3-.354.332-.595.041-1.038.094-1.663l.49.082c-.189-.247.093-.648.084-.693-.02-.098-.312-.115-.404-.252-.106-.153-.053-.406-.166-.568.113-.196.215-.03.36-.044.7-.074.332-1.044-.36-.732l-.209-.405c-.362.28-.068.446-.039.7.07.634-.77.539-.805.062-.013-.189.255-.414-.017-.762v-.004Zm-.49 5.638-1.066.081c-.183.184.333 2.1.328 2.492-.004.242-.349 1.146-.246 1.267.174.037.186-.089.26-.19.462-.634.23-1.03.324-1.717.038-.27.47-1.86.398-1.932l.002-.001Zm.902.163-.738-.163c.053 1.29-1.105 2.517-.041 3.676-.027-.425-.18-.708-.104-1.166.06-.357 1.062-2.177.881-2.347h.002ZM4.59 33.227l6.73-.032c.085-.097.068-.215.078-.33.079-.862.12-3.779-.04-4.543-.19-.907-1.183-.68-1.877-.887-.487-.953.786-.582 1.294-.575a143.7 143.7 0 0 0 4.105 0c.386-.005 1.099-.307 1.18.285-.517.787-2.058.028-2.048 1.464l.01 11.517c.107.69.484.829 1.108.938.282.05.818-.099.92.311.175.693-1.187.353-1.5.348a94.511 94.511 0 0 0-3.615 0c-.324.005-1.324.248-1.519-.051-.258-.77.458-.535.928-.62.578-.106.954-.305 1.039-.926.23-1.7-.15-3.874 0-5.626l-.094-.272c-.19-.082-.388-.092-.591-.105-1.526-.1-3.99-.121-5.5 0-.2.017-.408.035-.574.163l-.019 5.906c.205 1.22 1.604.66 1.927.98.125.122.122.459-.034.557l-6.492-.018v-.548c.79-.211 1.802.032 1.95-1.04-.197-3.721.285-7.75.01-11.435-.103-1.369-.938-.96-1.96-1.275v-.552l6.485-.008c.515.766-.762.64-1.189.755-.306.082-.716.436-.716.756v4.861l.004.002ZM24.495 26.715c5.563-.535 10.675 3.699 8.975 9.516-1.927 6.594-11.46 7.726-15.059 1.892-3.055-4.952.51-10.874 6.084-11.408Zm.574.572c-7.3.357-5.776 14.553 1.04 14.027 6.437-.497 6.48-14.395-1.04-14.027ZM74.769 30c-.047.148-.364.163-.494.083-.149-.091-.542-1.051-.738-1.307-.846-1.09-3.352-1.247-4.632-1.108-.555.061-.656.344-.699.856-.089 1.07-.106 3.202 0 4.257.033.329.188.548.543.603.68.107 2.404.03 3.045-.225.54-.214.699-.538.942-1.023.124-.25.18-.839.52-.875.424-.044.3.85.288 1.192-.02.633-.164 1.41-.171 2.035-.004.324.184 1.958-.007 2.077-.584.363-.819-1.193-1.07-1.57a1.768 1.768 0 0 0-1.34-.787c-.34-.034-2.295-.048-2.497.042a.487.487 0 0 0-.253.402c.089 1.525-.104 3.152 0 4.666.072 1.03.36 1.482 1.439 1.588 1.917.188 3.412.052 4.502-1.64.203-.316.56-1.392.974-1.288.264.11.23.356.222.599-.023.594-.219 2.007-.347 2.598-.115.525-.432.594-.921.634-3.204.268-6.766-.415-10.007.002-.46.087-.78-.483-.347-.68.786-.356 1.748.217 1.87-1.16l-.01-11.516c-.175-1.277-1.525-.635-1.964-1.068-.278-.274 0-.596.37-.6 3.312-.043 6.676.11 10.006.07.162 0 .776-.173.776.118V30ZM45.522 27.406l-.067-.473c.38-.288.75-.08 1.15-.075 1.037.014 2.085.014 3.123 0 .339-.005.732-.228 1.012.13v.304c-.09.264-1.107.226-1.404.316-.503.152-.638.637-.694 1.107-.342 2.829.19 6.231-.02 9.13-.293 4.06-4.269 4.468-7.56 3.934-2.376-.385-3.985-1.68-4.17-4.179-.217-2.926.186-6.099-.019-9.05-.068-.467-.292-.836-.777-.942-.369-.08-1.474.055-1.242-.62.284-.358.675-.135 1.013-.13 1.53.02 3.07.019 4.598 0 .478-.007 1.425-.298.987.575-.724.254-1.732-.05-1.929.936.194 3.108-.278 6.567-.003 9.634.17 1.893 1.421 3.085 3.316 3.231 2.782.218 4.699-.662 4.885-3.634.15-2.403.166-6.027 0-8.422-.022-.322-.108-1.018-.292-1.261-.4-.526-1.352-.319-1.904-.513l-.003.002ZM79.306 27.945c-.838.836-.826 2.346-.028 3.199 1.67 1.784 6.152 1.808 6.548 5.239.559 4.829-4.423 6.65-8.327 4.95-.3-.13-.728-.305-.853-.621-.143-.365-.114-2.144-.075-2.62.02-.254.051-.766.32-.822.13-.028.261.075.326.175.167.26.289 1.066.485 1.476.557 1.154 1.844 2.311 3.173 2.395 1.416.088 2.968-.916 3.075-2.405.32-4.426-7.628-3.17-7.22-8.504.222-2.902 2.988-3.891 5.54-3.718.443.031 2.336.337 2.536.66.055.09.103.34.116.457.053.432.082 1.97.01 2.36-.076.414-.486.338-.7-.037-.352-.612-.376-1.336-.871-1.991-.866-1.147-3.06-1.181-4.056-.19l.001-.003ZM62.404 38.146l.44.06c.221.306-.293 2.764-.312 3.294l-.304.269c-3.154-.031-6.322-.1-9.477-.048-.304.005-1.321.3-1.246-.27.09-.7 1.719-.038 2.011-1.094.154-4.018.19-8.103-.019-12.119-.056-.31-.384-.56-.678-.63-.294-.07-1.72-.005-1.26-.636.264-.36.838-.12 1.193-.114 1.668.029 3.356-.094 5.006-.085.441.002.79.383.403.648-.685.472-1.809-.318-1.993 1.282.174 3.346-.262 6.975-.012 10.29.082 1.092.398 1.895 1.599 2.001 2.221.194 3.699-.945 4.65-2.846l-.001-.002ZM86 46.626v.817H58.617c.03-.268-.102-.623.123-.817H86ZM27.382 47.443H0v-.817h27.26c.225.194.092.549.122.817ZM44.884 44.992c.84.113 1.348.797 1.239 1.636-.062.465-.321.569-.535.928.632.453.373 1.21.487 1.807.041.213.34.322.244.613l-1.025-.08c-.331-.623.253-1.848-.734-1.964-.523-.061-1.149.048-1.683.002v2.042h-.82v-4.984c.883.085 1.973-.115 2.827 0Zm-.328.736c-.509-.072-1.155.052-1.681 0v1.47h1.845c.451 0 .747-.946.368-1.264-.064-.053-.45-.194-.532-.206ZM55.503 46.463h-.82c.143-1.033-1.605-1.295-2.087-.569-.627.945 1.675 1.08 2.213 1.3 1.509.619.933 2.54-.598 2.76-1.39.2-2.778-.247-2.725-1.859h.82c-.275 1.515 2.88 1.534 2.424.159-.15-.451-1.74-.623-2.22-.809-.616-.24-.927-.654-.853-1.343.206-1.937 4.1-1.758 3.849.36l-.003.001ZM38.192 45.002l1.815 4.972-.976-.008-.427-1.37h-1.869l-.456 1.3-.945.078 1.896-4.971h.962Zm.094 2.85c-.159-.446-.295-1.011-.488-1.433-.038-.082-.05-.193-.166-.201l-.574 1.634h1.23-.002ZM31.48 48.015v1.961h-.902v-4.984h2.664c.082 0 .54.196.642.26.806.501.769 1.875.014 2.436-.564.42-1.72.285-2.418.327Zm0-.817h1.681c.426 0 .607-.89.252-1.23a2.627 2.627 0 0 0-.496-.24h-1.435v1.47h-.002ZM71.3 25.687a.26.26 0 0 1-.178.073l-4.776-2.727-.336-.316c.09-.431.458-.71.763-.991l4.598 3.49c.192.105.051.364-.072.47ZM49.435 44.992h-.902v4.984h.902v-4.984ZM53.7 2.507a4.041 4.041 0 0 0-.575 0c.102-.04.12-.092.287-.092.168 0 .184.053.287.092Z"/><path d="M53.125 2.507c-.026.009-.22.32-.233.387-.114.54.335.743.807.675-.962.383-1.218-.803-.574-1.062ZM53.7 3.57c.31-.2.291-.957 0-1.063a.573.573 0 0 1 0 1.062ZM45.828 3.324c.13.13-.114.375-.244.245-.13-.129.114-.374.244-.245Z"/><path d="m53.608 2.677.09.729-.368-.327-.123.327v-.735l.401.006Zm-.075.075c-.13-.129-.376.114-.244.245.132.132.376-.114.244-.245Z"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h86v50H0z"/></clipPath></defs></svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  <span class="sr-only">Retour à l'accueil</span>
+    </a>
+    
+              <!-- BEGIN @components//ui/header/header-right.twig -->
+              <div class="flex items-center justify-end space-x-2 relative">
+  
+  <div class="header-right__language hidden m:block">
+    <nav data-component="Menu" class="relative inline-block">
+      <button data-component="MenuBtn"
+        class="text-xs uppercase font-medium flex items-center gap-1">
+        <span>FR</span>
+        
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="size-3 block icon icon--chevron" data-ref="chevron">
+        <svg viewBox="0 0 9 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.44578 2.57713L4.91025 6.11266L1.33312 2.53553" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  </button>
+      <div data-component="MenuList"
+        data-option-enter-from="transform scale-95 opacity-0 pointer-events-none"
+        data-option-enter-active="transition duration-200 ease-out-expo"
+        data-option-leave-active="transition duration-200 ease-out-expo"
+        data-option-leave-to="transform scale-95 opacity-0 pointer-events-none"
+        class="z-10 w-80 absolute top-full mt-4 left-0 origin-top-left transform scale-95 opacity-0 pointer-events-none p-4 m:p-8 bg-white ring-1 ring-purple rounded-lg">
+        
+              <!-- BEGIN @components//ui/header/header-country-lang.twig -->
+              <form class="flex flex-col gap-4 m:gap-6">
+  
+              <!-- BEGIN @components//select-countries.twig -->
+              
+
+              <!-- BEGIN @components//select-choices.twig -->
+              
+
+
+<div  class="s:col-span-1 flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+      <label  class="text-sm leading-none font-medium uppercase text-purple" for="country-194342902">Pays *</label>
+        <select data-search="true"
+    class="block w-full font-sans font-medium text-sm leading-6 border border-purple !rounded-lg bg-transparent text-purple !py-4 !px-6 focus-visible:bg-white appearance-none"
+    name="country"
+    data-component="ChoicesSelect">
+                  <option data-custom-html="<span class='fflag fflag-AT ff-sm'></span> Österreich"
+          value="AT"
+          >
+          Österreich
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-GB ff-sm'></span> Great Britain"
+          value="GB"
+          >
+          Great Britain
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-BE ff-sm'></span> België / Belgique / Belgien"
+          value="BE"
+          >
+          België / Belgique / Belgien
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-BG ff-sm'></span> България"
+          value="BG"
+          >
+          България
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-HR ff-sm'></span> Hrvatska"
+          value="HR"
+          >
+          Hrvatska
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-CY ff-sm'></span> Κύπρος"
+          value="CY"
+          >
+          Κύπρος
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-CZ ff-sm'></span> Česká republika"
+          value="CZ"
+          >
+          Česká republika
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-DK ff-sm'></span> Danmark"
+          value="DK"
+          >
+          Danmark
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-EE ff-sm'></span> Eesti"
+          value="EE"
+          >
+          Eesti
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-FI ff-sm'></span> Suomi"
+          value="FI"
+          >
+          Suomi
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-FR ff-sm'></span> France"
+          value="FR"
+          selected>
+          France
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-DE ff-sm'></span> Deutschland"
+          value="DE"
+          >
+          Deutschland
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-GR ff-sm'></span> Ελλάδα"
+          value="GR"
+          >
+          Ελλάδα
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-HU ff-sm'></span> Magyarország"
+          value="HU"
+          >
+          Magyarország
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-IE ff-sm'></span> Éire"
+          value="IE"
+          >
+          Éire
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-IT ff-sm'></span> Italia"
+          value="IT"
+          >
+          Italia
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LV ff-sm'></span> Latvija"
+          value="LV"
+          >
+          Latvija
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LT ff-sm'></span> Lietuva"
+          value="LT"
+          >
+          Lietuva
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LU ff-sm'></span> Lëtzebuerg"
+          value="LU"
+          >
+          Lëtzebuerg
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-MT ff-sm'></span> Malta"
+          value="MT"
+          >
+          Malta
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-NL ff-sm'></span> Nederland"
+          value="NL"
+          >
+          Nederland
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-PL ff-sm'></span> Polska"
+          value="PL"
+          >
+          Polska
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-PT ff-sm'></span> Portugal"
+          value="PT"
+          >
+          Portugal
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-RO ff-sm'></span> România"
+          value="RO"
+          >
+          România
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SK ff-sm'></span> Slovensko"
+          value="SK"
+          >
+          Slovensko
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SI ff-sm'></span> Slovenija"
+          value="SI"
+          >
+          Slovenija
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-ES ff-sm'></span> España"
+          value="ES"
+          >
+          España
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SE ff-sm'></span> Sverige"
+          value="SE"
+          >
+          Sverige
+        </option>
+            </select>
+  </div>
+
+              <!-- END @components//select-choices.twig -->
+            
+              <!-- END @components//select-countries.twig -->
+              
+              <!-- BEGIN @components//select-choices.twig -->
+              
+
+
+<div  class="flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+      <label  class="text-sm leading-none font-medium uppercase text-purple" for="language-420740932">Langue</label>
+        <select data-search="false"
+    class="block w-full font-sans font-medium text-sm leading-6 border border-purple !rounded-lg bg-transparent text-purple !py-4 !px-6 focus-visible:bg-white appearance-none"
+    name="language"
+    data-component="ChoicesSelect">
+                  <option value="fr" >
+          Français
+        </option>
+                        <option value="en" >
+          English
+        </option>
+                        <option value="es" >
+          Español
+        </option>
+                        <option value="it" >
+          Italiano
+        </option>
+            </select>
+  </div>
+
+              <!-- END @components//select-choices.twig -->
+              
+              <!-- BEGIN @components//button.twig -->
+              
+
+
+
+
+
+
+
+
+
+<button type="submit" class="btn ">
+                                  <span>Appliquer</span>
+            
+</button>
+              <!-- END @components//button.twig -->
+            </form>
+
+              <!-- END @components//ui/header/header-country-lang.twig -->
+                  </div>
+    </nav>
+  </div>
+
+  
+  <div class="header-right__store items-center justify-center hidden m:flex">
+    <button data-component="Store" type="button" title="Nos boutiques" class="size-10">
+      
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="size-10 block [&amp;&gt;svg]:size-full icon icon--icon-store">
+        <svg viewBox="0 0 41 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.9794 24.6465L20.3329 30.293L14.6864 24.6465C11.5681 21.5281 11.5681 16.4719 14.6864 13.3535C17.8048 10.2351 22.861 10.2351 25.9794 13.3535C29.0004 16.3745 29.0946 21.2136 26.2625 24.3482L25.9794 24.6465Z" stroke="currentColor"/>
+<circle cx="20.333" cy="19" r="2.5" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  <span class="sr-only">Imprimer</span>
+    </button>
+  </div>
+
+  
+  <div class="header-right__search items-center justify-center">
+    
+              <!-- BEGIN @components//ui/header/header-search.twig -->
+              
+
+
+
+              <!-- BEGIN @components//modal/default.twig -->
+              
+
+
+
+
+
+
+
+
+
+
+
+
+<div  data-component="Panel Action" data-option-position="top" data-option-effect="setTimeout(() =&gt; {target.$refs.searchboxInput.focus();}, 50)" data-option-target="Search(#main-search)" data-option-on="open" id="searchbox">
+      <button data-ref="open[]" type="button" title="Rechercher" class="w-10 hidden m:block">
+      
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="size-10 block [&amp;&gt;svg]:size-full icon icon--icon-search-">
+        <svg viewBox="0 0 39 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16.333" cy="17.6663" r="6.571" transform="rotate(45 16.333 17.6663)" stroke="currentColor"/>
+<line x1="20.9292" y1="22.2625" x2="28.0003" y2="29.3336" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  <span class="sr-only">Imprimer</span>
+    </button>
+    <div data-id="modal_attributes"  class="z-50 group/modal fixed inset-0" style="visibility: hidden; pointer-events: none; opacity: 0;" aria-hidden aria-modal role="dialog" data-ref="modal">
+    <div data-id="overlay_attributes"  class="z-50 bg-black/20 absolute inset-0 transition duration-500 opacity-0" tabindex="-1" data-ref="overlay"></div>
+    <div data-id="wrapper_attributes"  class="p-0 m:py-4 h-auto z-50 items-start z-above absolute top-0 w-full h-full flex pointer-events-none top-0 left-0 items-start justify-center pointer-events-none">
+      <div data-id="container_attributes"  class="s:container !overflow-hidden flex justify-stretch transform transition duration-500 -translate-y-full z-above relative max-h-full overflow-x-hidden overflow-y-auto pointer-events-auto" data-ref="container">
+                <div data-id="content_attributes"   class="w-full flex flex-col rounded bg-sand" data-ref="content">
+              <div data-component="Search" id="main-search" class="relative">
+      <div data-ref="searchbox" class="top-8 bg-sand">
+        <div class="searchbox_header border-b border-brown/20 px-4 py-4 relative flex items-center">
+          <form class="w-full max-w-4xl mx-auto relative">
+            <div class="w-full relative flex items-center justify-between rounded-lg">
+              
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="hidden m:block size-10 block shrink-0 [&amp;&gt;svg]:size-ful text-brown absolute left-3 icon icon--icon-search-">
+        <svg viewBox="0 0 39 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16.333" cy="17.6663" r="6.571" transform="rotate(45 16.333 17.6663)" stroke="currentColor"/>
+<line x1="20.9292" y1="22.2625" x2="28.0003" y2="29.3336" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                        <input data-ref="searchboxInput"
+                class="flex-1 text-gray bg-sand-darker pl-4 pr-16 m:pl-16 m:pr-40 py-4 m:py-6 rounded-lg text-base  focus:ring-2  focus:ring-brown focus:outline-none search-cancel:hidden placeholder:text-gray/70 "
+                type="search"
+                placeholder="Recherchez un produit, une référence, une collection..." />
+              <button type="button"
+                title="Lancer la recherche"
+                class="bg-purple hover:bg-purple-light text-sand p-1 m:px-6 m:py-4 absolute right-2.5 rounded-md">
+                <span class="text-sm uppercase font-medium hidden m:block">Rechercher</span>
+                
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="size-8 m:size-10 block [&amp;&gt;svg]:size-full m:hidden icon icon--icon-search-">
+        <svg viewBox="0 0 39 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="16.333" cy="17.6663" r="6.571" transform="rotate(45 16.333 17.6663)" stroke="currentColor"/>
+<line x1="20.9292" y1="22.2625" x2="28.0003" y2="29.3336" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                          </button>
+            </div>
+          </form>
+
+          <button data-component="Action"
+            data-option-target="Panel(#searchbox)"
+            data-option-effect="target.close()"
+            type="button"
+            title="Fermer la recherche"
+            class="w-10 translate-x-2 m:translate-x-0 relative m:absolute m:right-4">
+            
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="size-10 block [&amp;&gt;svg]:size-full icon icon--cross">
+        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M6.16675 18L18.1667 6M6.16675 6L18.1667 18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                        <span class="sr-only">Imprimer</span>
+          </button>
+        </div>
+        <div class="searchbox_content m:p-6 relative" data-simplebar>
+          <div data-ref="searchboxContentInner"
+            class="searchbox_content-inner p-4 flex flex-col justify-stretch m:flex-row items-start m:justify-between gap-8 m:gap-14 xl:gap-28 overflow-auto h-full max-h-[calc(100vh-5.5rem)]">
+            
+            <div class="searchbox_content-popular w-auto m:w-auto shrink-0">
+              <h3 class="text-xs font-medium tracking-wider uppercase text-brown mb-6">
+                Suggestions de recherche
+              </h3>
+              <ul class="searchbox_content-popular-list space-y-2">
+                                  <li class="searchbox_content-popular-item">
+                    <a href="#"
+                      class="text-sm text-purple uppercase hover:underline"
+                      data-ref="suggest[]">
+                      Embrasses
+                    </a>
+                  </li>
+                                  <li class="searchbox_content-popular-item">
+                    <a href="#"
+                      class="text-sm text-purple uppercase hover:underline"
+                      data-ref="suggest[]">
+                      Tringle
+                    </a>
+                  </li>
+                                  <li class="searchbox_content-popular-item">
+                    <a href="#"
+                      class="text-sm text-purple uppercase hover:underline"
+                      data-ref="suggest[]">
+                      Franges
+                    </a>
+                  </li>
+                                  <li class="searchbox_content-popular-item">
+                    <a href="#"
+                      class="text-sm text-purple uppercase hover:underline"
+                      data-ref="suggest[]">
+                      Galons
+                    </a>
+                  </li>
+                                  <li class="searchbox_content-popular-item">
+                    <a href="#"
+                      class="text-sm text-purple uppercase hover:underline"
+                      data-ref="suggest[]">
+                      Glands de clé
+                    </a>
+                  </li>
+                              </ul>
+            </div>
+
+            
+            <div class="searchbox_best-sells w-full flex-1">
+              <h3 class="text-xs font-medium tracking-wider uppercase text-brown mb-6">
+                Produits suggérés
+              </h3>
+              <div class="searchbox_best-sells--products flex flex-nowrap overflow-auto m:overflow-hidden -mx-4 px-4 s:mx-0 s:px-0 s:grid s:grid-cols-3 gap-6">
+                                  <div class="w-4/5 shrink-0 m:w-full">
+                    
+              <!-- BEGIN @components//ui/card/card-listing-product.twig -->
+                  
+
+<div  class="relative">
+  <article class="product-card group/card relative cursor-pointer bg-sand ring-0 ring-gray/10 overflow-hidden">
+    
+    <header class="product-card__header relative bg-sand-darker flex-1">
+      <figure class="product-card__image aspect-[312/400]">
+        <div class="product-card__image--main bg-sand-darker h-full w-full">
+          <img class="object-contain w-full h-full mix-blend-multiply"
+            loading="lazy"
+            src="/assets/products/32031_9700_L3_1.jpg"
+            alt="Embrasse&#x20;1&#x20;gland" />
+        </div>
+                  <div class="product-card__image--hover bg-sand-darker h-full w-full absolute inset-0 pointer-events-none opacity-0 group-hover/card:opacity-100 group-hover/card:pointer-events-auto transition-opacity duration-300">
+            <img class="object-cover w-full h-full mix-blend-multiply"
+              loading="lazy"
+              src="/assets/products/6644cbbd61180.jpg"
+              alt="Embrasse&#x20;1&#x20;gland" />
+          </div>
+        
+        
+        <div class="product-card__badges absolute top-0 inset-x-0 z-1 flex items-center justify-start flex-wrap p-2 gap-2 pointer-events-none">
+                      
+              <!-- BEGIN @components//badge.twig -->
+              <span  class="bg-brown-light text-purple inline-flex justify-center items-center gap-2.5 px-1.5 py-1 rounded text-xxs font-medium font-sans uppercase leading-[10px] tracking-wide">Nouveauté</span>
+
+              <!-- END @components//badge.twig -->
+                                            
+              <!-- BEGIN @components//badge.twig -->
+              <span  class="bg-sand text-purple inline-flex justify-center items-center gap-2.5 px-1.5 py-1 rounded text-xxs font-medium font-sans uppercase leading-[10px] tracking-wide">-20%</span>
+
+              <!-- END @components//badge.twig -->
+                              </div>
+      </figure>
+
+      
+      <div class="product-card__infos absolute inset-x-4 bottom-4 p-4 bg-white translate-y-8 opacity-0 pointer-events-none group-hover/card:translate-y-0 group-hover/card:opacity-100 group-hover/card:pointer-events-auto transition-all duration-300 divide-x divide-gray/20 text-brown text-xxs uppercase tracking-wide font-medium flex items-center justify-between border border-gray/20">
+        <span class="flex-1">REF : 1234567890</span>
+        <div class="flex-1 flex items-center justify-end gap-2">
+                                
+          <svg aria-hidden="true"
+            width="12"
+            height="12"
+            viewBox="0 0 12 12"
+            fill="none"
+            class="size-3 flex-shrink-0">
+            <circle cx="6" cy="6" r="4" fill="#5C8871" />
+          </svg>
+
+                      <span class="">STOCK : 40 PE</span>
+                  </div>
+      </div>
+    </header>
+
+    
+    <div class="product-card__content shrink-0 flex flex-col m:flex-row items-stretch gap-4 m:gap-2 justify-between py-4">
+      <div class="flex flex-col justify-end space-y-2">
+        <p class="text-xs font-sans font-medium leading-none uppercase text-brown">
+          ZELDA
+        </p>
+        <span class="text-sm font-sans font-medium leading-none uppercase text-gray">
+          Embrasse 1 gland
+        </span>
+      </div>
+      <div class="flex flex-col m:justify-end m:text-right space-y-1">
+                  <p class="text-xxs bg-gree font-sans font-medium leading-none uppercase text-brown line-through tracking-widest">
+            80&nbsp;€&nbsp;HT
+          </p>
+                <p class="text-sm font-sans font-medium leading-none uppercase text-gray tracking-widest">
+          100&nbsp;€&nbsp;HT
+        </p>
+      </div>
+    </div>
+
+    <a href="/produit/embrasse-1-gland" class="absolute inset-0"></a>
+  </article>
+</div>
+
+              <!-- END @components//ui/card/card-listing-product.twig -->
+                              </div>
+                                  <div class="w-4/5 shrink-0 m:w-full">
+                    
+              <!-- BEGIN @components//ui/card/card-listing-product.twig -->
+                  
+
+<div  class="relative">
+  <article class="product-card group/card relative cursor-pointer bg-sand ring-0 ring-gray/10 overflow-hidden">
+    
+    <header class="product-card__header relative bg-sand-darker flex-1">
+      <figure class="product-card__image aspect-[312/400]">
+        <div class="product-card__image--main bg-sand-darker h-full w-full">
+          <img class="object-contain w-full h-full mix-blend-multiply"
+            loading="lazy"
+            src="/assets/products/36249_9017_P3_1.jpg"
+            alt="Embrasse&#x20;1&#x20;gland" />
+        </div>
+        
+        
+        <div class="product-card__badges absolute top-0 inset-x-0 z-1 flex items-center justify-start flex-wrap p-2 gap-2 pointer-events-none">
+                                
+              <!-- BEGIN @components//badge.twig -->
+              <span  class="bg-sand text-purple inline-flex justify-center items-center gap-2.5 px-1.5 py-1 rounded text-xxs font-medium font-sans uppercase leading-[10px] tracking-wide">-20%</span>
+
+              <!-- END @components//badge.twig -->
+                                  
+              <!-- BEGIN @components//badge.twig -->
+              <span  class="bg-sand text-purple inline-flex justify-center items-center gap-2.5 px-1.5 py-1 rounded text-xxs font-medium font-sans uppercase leading-[10px] tracking-wide">Boom</span>
+
+              <!-- END @components//badge.twig -->
+                              </div>
+      </figure>
+
+      
+      <div class="product-card__infos absolute inset-x-4 bottom-4 p-4 bg-white translate-y-8 opacity-0 pointer-events-none group-hover/card:translate-y-0 group-hover/card:opacity-100 group-hover/card:pointer-events-auto transition-all duration-300 divide-x divide-gray/20 text-brown text-xxs uppercase tracking-wide font-medium flex items-center justify-between border border-gray/20">
+        <span class="flex-1">REF : 1234567890</span>
+        <div class="flex-1 flex items-center justify-end gap-2">
+                                
+          <svg aria-hidden="true"
+            width="12"
+            height="12"
+            viewBox="0 0 12 12"
+            fill="none"
+            class="size-3 flex-shrink-0">
+            <circle cx="6" cy="6" r="4" fill="#5C8871" />
+          </svg>
+
+                      <span class="">STOCK : 40 PE</span>
+                  </div>
+      </div>
+    </header>
+
+    
+    <div class="product-card__content shrink-0 flex flex-col m:flex-row items-stretch gap-4 m:gap-2 justify-between py-4">
+      <div class="flex flex-col justify-end space-y-2">
+        <p class="text-xs font-sans font-medium leading-none uppercase text-brown">
+          ZELDA
+        </p>
+        <span class="text-sm font-sans font-medium leading-none uppercase text-gray">
+          Embrasse 1 gland
+        </span>
+      </div>
+      <div class="flex flex-col m:justify-end m:text-right space-y-1">
+                <p class="text-sm font-sans font-medium leading-none uppercase text-gray tracking-widest">
+          100&nbsp;€&nbsp;HT
+        </p>
+      </div>
+    </div>
+
+    <a href="/produit/embrasse-1-gland" class="absolute inset-0"></a>
+  </article>
+</div>
+
+              <!-- END @components//ui/card/card-listing-product.twig -->
+                              </div>
+                                  <div class="w-4/5 shrink-0 m:w-full">
+                    
+              <!-- BEGIN @components//ui/card/card-listing-product.twig -->
+                  
+
+<div  class="relative">
+  <article class="product-card group/card relative cursor-pointer bg-sand ring-0 ring-gray/10 overflow-hidden">
+    
+    <header class="product-card__header relative bg-sand-darker flex-1">
+      <figure class="product-card__image aspect-[312/400]">
+        <div class="product-card__image--main bg-sand-darker h-full w-full">
+          <img class="object-contain w-full h-full mix-blend-multiply"
+            loading="lazy"
+            src="/assets/products/36249_9150_P3_1.jpg"
+            alt="Embrasse&#x20;1&#x20;gland" />
+        </div>
+                  <div class="product-card__image--hover bg-sand-darker h-full w-full absolute inset-0 pointer-events-none opacity-0 group-hover/card:opacity-100 group-hover/card:pointer-events-auto transition-opacity duration-300">
+            <img class="object-cover w-full h-full mix-blend-multiply"
+              loading="lazy"
+              src="/assets/products/67ecf18679a90.jpg"
+              alt="Embrasse&#x20;1&#x20;gland" />
+          </div>
+        
+        
+        <div class="product-card__badges absolute top-0 inset-x-0 z-1 flex items-center justify-start flex-wrap p-2 gap-2 pointer-events-none">
+                            </div>
+      </figure>
+
+      
+      <div class="product-card__infos absolute inset-x-4 bottom-4 p-4 bg-white translate-y-8 opacity-0 pointer-events-none group-hover/card:translate-y-0 group-hover/card:opacity-100 group-hover/card:pointer-events-auto transition-all duration-300 divide-x divide-gray/20 text-brown text-xxs uppercase tracking-wide font-medium flex items-center justify-between border border-gray/20">
+        <span class="flex-1">REF : 1234567890</span>
+        <div class="flex-1 flex items-center justify-end gap-2">
+                                
+          <svg aria-hidden="true"
+            width="12"
+            height="12"
+            viewBox="0 0 12 12"
+            fill="none"
+            class="size-3 flex-shrink-0">
+            <circle cx="6" cy="6" r="4" fill="#E9304C" />
+          </svg>
+
+                      <span class="">NC</span>
+                  </div>
+      </div>
+    </header>
+
+    
+    <div class="product-card__content shrink-0 flex flex-col m:flex-row items-stretch gap-4 m:gap-2 justify-between py-4">
+      <div class="flex flex-col justify-end space-y-2">
+        <p class="text-xs font-sans font-medium leading-none uppercase text-brown">
+          ZELDA
+        </p>
+        <span class="text-sm font-sans font-medium leading-none uppercase text-gray">
+          Embrasse 1 gland
+        </span>
+      </div>
+      <div class="flex flex-col m:justify-end m:text-right space-y-1">
+                  <p class="text-xxs bg-gree font-sans font-medium leading-none uppercase text-brown line-through tracking-widest">
+            80&nbsp;€&nbsp;HT
+          </p>
+                <p class="text-sm font-sans font-medium leading-none uppercase text-gray tracking-widest">
+          100&nbsp;€&nbsp;HT
+        </p>
+      </div>
+    </div>
+
+    <a href="/produit/embrasse-1-gland" class="absolute inset-0"></a>
+  </article>
+</div>
+
+              <!-- END @components//ui/card/card-listing-product.twig -->
+                              </div>
+                              </div>
+            </div>
+          </div>
+          <div data-ref="searchboxResults"
+            class="search_content-results absolute top-0 left-0 z-10 w-full h-full bg-sand p-4 m:p-6  transition-opacity duration-300 ease-out-quad opacity-0 pointer-events-none is-active:opacity-100 is-active:pointer-events-auto">
+            <div class="max-w-4xl mx-auto">
+              <h3 class="text-xs font-medium tracking-wider uppercase text-brown mb-6">
+                Résultats de recherche
+              </h3>
+              <ul class="space-y-4">
+                                  <li class="text-base text-gray font-medium">
+                    <a data-ref="searchboxResultsItems[]" href="/produit/embrasse-1-gland">
+                      Embrasse 1 gland
+                    </a>
+                  </li>
+                                  <li class="text-base text-gray font-medium">
+                    <a data-ref="searchboxResultsItems[]" href="/produit/embrasse-2-glands">
+                      Embrasse 2 glands
+                    </a>
+                  </li>
+                                  <li class="text-base text-gray font-medium">
+                    <a data-ref="searchboxResultsItems[]" href="/produit/embrasse-boucles">
+                      Embrasse boucles
+                    </a>
+                  </li>
+                                  <li class="text-base text-gray font-medium">
+                    <a data-ref="searchboxResultsItems[]" href="/produit/embrasse-cuir">
+                      Embrasse cuir
+                    </a>
+                  </li>
+                                  <li class="text-base text-gray font-medium">
+                    <a data-ref="searchboxResultsItems[]" href="/produit/embrasse-cable">
+                      Embrasse câblé
+                    </a>
+                  </li>
+                                <li>
+                  <a href="#"
+                    class="text-sm text-purple uppercase font-medium underline underline-offset-2">
+                    Voir tous les résultats
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+              <!-- END @components//modal/default.twig -->
+            
+              <!-- END @components//ui/header/header-search.twig -->
+              </div>
+
+  
+  <div class="header-right__user flex items-center justify-center m:static">
+    <nav data-component="Menu" data-option-mode="hover" class="inline-block">
+      <button data-component="MenuBtn"
+        class="text-xs uppercase font-medium flex items-center gap-1 s:py-4">
+        <svg aria-hidden="true"
+          width="12"
+          height="12"
+          viewBox="0 0 12 12"
+          fill="none"
+          class="size-3 flex-shrink-0">
+          <circle cx="6" cy="6" r="4" fill="#5C8871" />
+        </svg>
+        <span class="hidden m:block">Espace pro</span>
+        
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="w-10 block -mt-0.5 mx-auto m:hidden icon icon--icon-user">
+        <svg viewBox="0 0 41 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M28.8335 31.2246V29.2246C28.8335 24.8063 25.2518 21.2246 20.8335 21.2246V21.2246C16.4152 21.2246 12.8335 24.8063 12.8335 29.2246V31.2246" stroke="currentColor"/>
+<circle cx="20.8335" cy="14.2871" r="4.5" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  </button>
+      <div data-component="MenuList"
+        data-option-enter-from="transform translate-y-8 opacity-0 pointer-events-none"
+        data-option-enter-active="transition duration-200 ease-out-expo"
+        data-option-leave-active="transition duration-200 ease-out-expo"
+        data-option-leave-to="transform translate-y-8 opacity-0 pointer-events-none"
+        class="z-10 w-56 absolute top-full s:translate-y-px pt-3 s:pt-4 -right-4 translate-x-px s:translate-x-px m:-right-6 origin-top-right transform opacity-0 pointer-events-none">
+        <ul class="space-y-4 hover:[&_a]:underline [&>li]:pt-4 divide-y divide-gray/20 uppercase font-medium text-xs text-gray border border-purple/20 px-4 bg-sand">
+          <li><a href="/espace-pro/compte/"><span>Mon compte</span></a></li>
+          <li>
+            <a href="/espace-pro/compte/commandes-et-devis/"><span>Commandes & devis</span></a>
+          </li>
+          <li><a href="/espace-pro/compte/liste-envies/"><span>Liste d'envies</span></a></li>
+          <li><a href="/espace-pro/compte/infos/"><span>Mes informations</span></a></li>
+          <li class="pb-4"><a href="/logout/"><span>Se déconnecter</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  
+  <div class="header-right__cart flex items-center justify-center">
+    <div class="w-px h-6 bg-gray/20 mx-4 hidden m:block"></div>
+    <button data-component="Cart" type="button" title="Panier" class="w-10 relative">
+      
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="w-5 block -mt-0.5 mx-auto [&amp;&gt;svg]:w-5 icon icon--icon-cart">
+        <svg viewBox="0 0 18 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="5.5" width="17" height="17" rx="1.5" stroke="currentColor"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M13 9V5C13 2.79086 11.2091 1 9 1V1C6.79086 1 5 2.79086 5 5V9" stroke="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  <span class="absolute mt-0.5 top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 text-xs font-medium">
+        0
+      </span>
+    </button>
+  </div>
+</div>
+
+              <!-- END @components//ui/header/header-right.twig -->
+              </div>
+</header>
+
+              <!-- END @components//ui/header/header.twig -->
+                            <div class="container flex flex-col items-center justify-center">
+    <form action="" method="post" class="flex flex-col gap-8 py-8 w-full max-w-xl mx-auto">
+      <h1 class="text-4xl font-serif text-gray font-light uppercase text-center">
+        Mot de passe oublié
+      </h1>
+      <div class="flex flex-col gap-6">
+        <p>
+          Saisissez l'adresse email associée à votre compte et nous vous enverrons un lien
+          permettant de réinitialiser votre mot de passe.
+        </p>
+        
+              <!-- BEGIN @components//field.twig -->
+              
+
+
+
+
+<div  class="flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+            <label  class="text-sm leading-none font-medium uppercase text-purple" for="email-1427272591">Mon adresse e-mail *</label>
+                  <input type="email"  class="block w-full font-sans font-medium text-sm leading-6 border border-purple rounded-lg bg-transparent text-purple  py-4 px-6 focus-visible:bg-white appearance-none" required id="email-1427272591" name="email" />
+    </div>
+
+              <!-- END @components//field.twig -->
+                  </div>
+      <div class="flex flex-col gap-3">
+        
+              <!-- BEGIN @components//button.twig -->
+              
+
+
+
+
+
+
+
+
+
+<button type="submit" class="btn ">
+                                  <span>Valider</span>
+            
+</button>
+              <!-- END @components//button.twig -->
+                  </div>
+    </form>
+  </div>
+          
+              <!-- BEGIN @components//ui/footer/prefooter.twig -->
+              
+<section class="prefooter max-w-full overflow-hidden">
+  <div class="container">
+    <div data-component="Slider"
+      data-option-mode="left"
+      data-option-fit-bounds
+      data-option-contain
+      class="space-y-4 py-20">
+      <div data-component="SliderDrag"
+        data-ref="wrapper"
+        data-option-active-breakpoints="xxs xs s"
+        tabindex="0"
+        class="flex flex-nowrap">
+                  <div data-component="SliderItem"
+            class="shrink-0 px-4 m:px-8 w-full xs:w-1/2 m:w-1/4 text-center space-y-2">
+            <h3 class="font-serif text-lg uppercase leading-none text-gray tracking-wide">
+              Héritage et Expertise
+            </h3>
+            <p class="font-sans text-base text-gray">Depuis 1928, Houlès incarne l'excellence dans la passementerie et la décoration d'intérieur.</p>
+          </div>
+                  <div data-component="SliderItem"
+            class="shrink-0 px-4 m:px-8 w-full xs:w-1/2 m:w-1/4 text-center space-y-2">
+            <h3 class="font-serif text-lg uppercase leading-none text-gray tracking-wide">
+              qualité produit
+            </h3>
+            <p class="font-sans text-base text-gray">Nous garantissons des produits durables et finis avec soin, comme les accessoires pour rideaux.</p>
+          </div>
+                  <div data-component="SliderItem"
+            class="shrink-0 px-4 m:px-8 w-full xs:w-1/2 m:w-1/4 text-center space-y-2">
+            <h3 class="font-serif text-lg uppercase leading-none text-gray tracking-wide">
+              Innovation et Design
+            </h3>
+            <p class="font-sans text-base text-gray">Houlès propose des collections modernes et innovantes, en collaboration avec des designers.</p>
+          </div>
+                  <div data-component="SliderItem"
+            class="shrink-0 px-4 m:px-8 w-full xs:w-1/2 m:w-1/4 text-center space-y-2">
+            <h3 class="font-serif text-lg uppercase leading-none text-gray tracking-wide">
+              Service Client et Support
+            </h3>
+            <p class="font-sans text-base text-gray">Un service client réactif et des solutions personnalisées pour vos projets.</p>
+          </div>
+              </div>
+
+      <div data-component="SliderDots"
+        data-option-enter-to="is-active"
+        data-option-enter-keep
+        class="space-x-4 m:hidden flex items-center justify-center">
+                  <button type="button" data-ref="dots[]" class="group/dot h-10 w-10">
+            <span class="block w-full h-0.5 bg-brown opacity-30 group-[&.is-active]/dot:opacity-100 group-hover/dot:opacity-75 transition-opacity duration-300 ease-out-quad"></span>
+            <span class="sr-only">Go to slide #1</span>
+          </button>
+                  <button type="button" data-ref="dots[]" class="group/dot h-10 w-10">
+            <span class="block w-full h-0.5 bg-brown opacity-30 group-[&.is-active]/dot:opacity-100 group-hover/dot:opacity-75 transition-opacity duration-300 ease-out-quad"></span>
+            <span class="sr-only">Go to slide #2</span>
+          </button>
+                  <button type="button" data-ref="dots[]" class="group/dot h-10 w-10">
+            <span class="block w-full h-0.5 bg-brown opacity-30 group-[&.is-active]/dot:opacity-100 group-hover/dot:opacity-75 transition-opacity duration-300 ease-out-quad"></span>
+            <span class="sr-only">Go to slide #3</span>
+          </button>
+                  <button type="button" data-ref="dots[]" class="group/dot h-10 w-10">
+            <span class="block w-full h-0.5 bg-brown opacity-30 group-[&.is-active]/dot:opacity-100 group-hover/dot:opacity-75 transition-opacity duration-300 ease-out-quad"></span>
+            <span class="sr-only">Go to slide #4</span>
+          </button>
+              </div>
+    </div>
+  </div>
+</section>
+
+              <!-- END @components//ui/footer/prefooter.twig -->
+                  
+              <!-- BEGIN @components//ui/footer/footer.twig -->
+              
+
+
+<footer class="footer bg-purple-light text-white">
+  <div class="container">
+    
+    <section class="footer__top py-14 l:py-20">
+      <a href="/" class="mx-auto block w-fit">
+        
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block h-20 s:h-28 w-auto text-white [&amp;_svg]:h-full [&amp;_svg]:w-auto [&amp;_svg]:mx-auto icon icon--logo-houles-resize">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 86 50"><g fill="currentColor" clip-path="url(#a)"><path d="M44.108 3.978c-.233.262-.626.37-.809.705-.172.313-.188.742-.174 1.09.552-.23 1.384-.422 1.63-1.03.246-.607-.246-.505-.463-.992-.127-.282-.114-.609-.261-.883-.234-.163-1.415.112-1.769.126-.123.005-.237.056-.203-.12.388-.467.791-.893 1.273-1.265.271-.21 1.257-.748 1.35-.86.155-.192.01-.44.162-.574.285-.25 1.708-.235 2.014.038.24.21.041.582.132.728.015.024.384.186.504.274.68.496 1.348 1.175 1.53 2.028l-1.886-.164c.002.216.03.427-.061.633-.173.399-.636.176-.376 1.07.244.838 1.175.655 1.62 1.164.435.497.546 1.74 1.276 2.119V5.083c0-.08-.275-.58-.357-.666l-.71-.437h5.084c-.301.21-.984.7-.984 1.103v5.76c.228.076.738-.196.866-.006.024.036.121.785.116.858-.012.18-.205.332-.164.562.01.061.152.058.193.153.27.628-.622.86-.752.332-.053-.214.243-.698-.258-.757v8.946c0 .196.328.604.497.73.17.126.525.142.487.373h-5.083c-.047-.225.286-.2.469-.31.38-.23.552-.607.596-1.04l.007-7.261c-.8-.136-.02-.934-.66-1.113-.31.437.034.548.05.774.024.378-.397.528-.706.37a5.929 5.929 0 0 1-.27 1.977c-.18.572-.528 1.003-.753 1.537-.251.598-.34 1.21-.557 1.815-.316.88-.947 1.557-.795 2.548.026.165.37.815.323.863l-.94-.654c-.198.05-.375.948-.78.817.044-.718.313-1.351.25-2.086-.032-.36-.194-.703-.24-1.07-.113-.873.003-1.761-.275-2.585-.125-.37-.376-.742-.497-1.139-.197-.641-.171-1.28-.326-1.879-.035-.13-.19-.235-.212-.367-.035-.206.33-.705.11-1.005l-.208.283.005 8.255c.074.724.272.754.795 1.085.084.052.145-.009.106.183h-4.92c-.05-.235.226-.163.407-.289.24-.167.458-.44.487-.739l.007-7.794c-.024-.024-.454.16-.615-.163-.16-.324.376-.756-.082-1.144l-.35.448c.417.38-.121.995-.506.652-.45-.404.327-.755-.005-1.263-.524.284-.313.408-.33.77-.027.581-.883.457-.818-.074.022-.188.42-.472.248-.86-.614.167-.371.441-.407.771-.048.444-.888.416-.825-.156.02-.18.424-.477.248-.86-.597.223-.228.708-.404.945-.249.338-.67.071-.738.122l-5.106 8.27c-.166.328-.024.867.264 1.08.158.116.414.089.49.288h-2.95l1.152-.855 5.735-8.99c-.287-.051-.473-.113-.557-.42-.024-.263.43-.4.31-.872-.016-.063-.161-.053-.168-.104-.019-.13.4-.926.521-.92l1.006.31.163-.07c.926-1.538 1.977-3.014 2.889-4.558.203-.343.716-.94.34-1.286-.142-.13-.42-.123-.487-.29h5.083l.002-.003ZM45.14.226c-.314.1-.073.697.284.446.201-.14.072-.56-.284-.446Zm.523.81c-.969-.103-1.874.513-2.46 1.224.403.08.71-.21 1.047-.303.607-.165 1.433-.018 1.411-.92h.002Zm1.23.49c-.097-.25-.333-.27-.574-.243v.246h.574v-.002Zm-.492.328c.02-.293-.297-.257-.492-.245v.245h.492Zm-.437.44c-.228-.127-1.207-.23-1.278.02-.087.299.45 1.432.873 1.487.75-.078.765-.87 1.004-1.418l-.19-.112c-.34.316-.324.07-.41.022v.001Zm.416 1.58c.176-.17.241-.785.267-1.04l-.572.941c.007.211.177.225.306.099Zm.431-.06-.041-.326c-.126.088-.144.175-.123.326h.164Zm-.902.082h-.49l.133.235h.224l.133-.235Zm.492.409-.24-.04.076-.205-.531.323-.533-.242c.087.35.285 1.062.736.817l-.355.235-.463-.48.486 1.027.498-.128c.027.133-.111.284-.222.315-.467.13-.552-.569-.759-.768-.279-.269-.531-.044-.166.095v.276l-.246-.163c-.084.555.383.575.554.754.072.076.077.267.148.383.347.56.846.053.937-.402-.28.303-.858.625-.819-.082.137-.02.09.208.207.246.282.086.829-.79.926-1.04l.019-.138-.159-.084.067-.24-.246-.178.085-.28v-.001Zm-6.395 4.902V5.285l-3.198 5.023c-.005.089 1.568.419 1.75.357.038-.013.5-.548.536-.61.135-.244.126-.583.276-.828l.636-.018v-.002ZM47.14 5.53l-.248-.046L46.322 7c.174.038.186-.088.26-.189.124-.17.667-1.144.56-1.28h-.002Zm-3.935.613v2.41c.494-.053.36-.902.865-.982.475-.075.432.162.615.278.13.081.442.115.483.263-.213.397-.054.405-.003.795-.425.213-.205.368-.279.542-.042.1-.264.195-.281.3-.014.09.12.17.128.234.013.131-.713.88-.79 1.144-.063.213.26.13.368.039.21-.177 1.194-2.036 1.31-2.37.458-1.319-.482-.96-.613-1.346l.164-.081c-.077-.123-.255-.162-.33-.266-.114-.158-.212-.718-.256-.746-.067-.04-.24.012-.337-.028-.31-.133-.613-.58-1.045-.188l.001.002Zm1.955.218-.314-.014c-.23.215 1.13 1.656 1.228.572-.427.235-.8-.16-.914-.558Zm3.127 1.293c-.182.812.283.642.575 1.02.198.255.122.49.255.727.169.305.442.318.487-.07.065-.568-.236-.546-.484-.916-.282-.42-.564-1.826-1.12-1.82-.216.15-.496.105-.721.176-.195.061-.207.298-.305.356-.11.066-.273-.096-.41-.012-.152.092-.16.497-.263.6-.077.077-.287.047-.314.154-.16.451 1.273 3.31 1.45 3.368a.473.473 0 0 0 .23.006c.076-.052.13-.082.119-.188-.016-.17-.87-1.203-.974-1.482l.408.083-.408-.328c-.058-.174.14-.102.156-.128.133-.197-.322-.165-.24-.403h.328l-.047-.412.375-.08-.162-.45c.075-.172.27-.04.331-.083.066-.043.06-.186.08-.2.026-.021.469.242.652.08l.002.002Zm-5.082 1.267v2.328c.096-.013.243.033.316-.012.08-.047.54-1.52.672-1.74-.287-.256-.183-.981-.661-.828-.075.024-.31.194-.327.254V8.92Zm4.847 2.318h1.413c.516-.67-.299-.962-.683-1.421-.157-.19-.639-1.132-.78-1.101-.542.87-.182 1.63.052 2.52l-.002.002Zm-8.455-1.215c-.106-.107-.774.46-.654.57.365-.1.663-.13.654-.57Zm.24.17c-.189-.12-.187.25-.326.357-.15.118-.468.033-.404.29l.902.082c.029-.201.012-.615-.17-.729h-.001Zm7.303 1.137c-.104-.368-.138-.934-.654-.693-.104.05-.205.264-.3.281-.14.024-.216-.206-.329-.228-.128-.026-.294.21-.545.141-.133-.035-.214-.267-.345-.233-.015.177-.354.426-.364.455-.034.105.048.28.116.28h2.42l.001-.003Zm-12.214 0 .408-.204-.406-.204v.408h-.002Zm.654-.163c-.131-.147-.38.398-.326.49.11-.03.383-.427.326-.49Zm.412.49c.17-.066.275-.223.244-.409-.036-.075-.292.351-.244.409Zm1.228-.162-.492-.082.038.41.21.042.243-.37h.001Zm.983.162-.49-.082v.49c.179.104.59-.325.49-.408Zm.984.163-.574-.081.082.572c.114.12.447-.394.492-.489v-.002Zm.81.176-.48-.094.176.56.316.012-.012-.478Zm13.374-.094h-.41l.087.322h.236l.087-.322Zm-3.772.327h-.327l.082.408c.255.02.265-.213.245-.408Zm-4.673.082h-.327v.49c.216.076.395-.426.327-.49Zm.984 1.307c-.234.046-.58-.058-.644-.305-.062-.231.326-.606-.012-1.002-.704.418.38 1.314-.733 1.31.022.574-.044 1.183-.002 1.752.034.46.23 1.016.245 1.472.01.301-.214.706-.007 1.049 1.276.534.813-1.298.82-1.948.003-.347.471-2.2.335-2.328h-.002Zm0-1.307h-.492c.073.64.444.636.492 0Zm.984 0h-.492l.094.394h.306l.092-.394Zm1.885 0h-.493l.166.408c.13.095.364-.276.327-.409Zm-2.543.081c-.53.116-.182.516-.167.698.072.854.215 2.116.167 2.936-.029.484-.623 2.009.205 2.012.576.002.38-.713.467-1.013.037-.127.225-.22.3-.354.332-.595.041-1.038.094-1.663l.49.082c-.189-.247.093-.648.084-.693-.02-.098-.312-.115-.404-.252-.106-.153-.053-.406-.166-.568.113-.196.215-.03.36-.044.7-.074.332-1.044-.36-.732l-.209-.405c-.362.28-.068.446-.039.7.07.634-.77.539-.805.062-.013-.189.255-.414-.017-.762v-.004Zm-.49 5.638-1.066.081c-.183.184.333 2.1.328 2.492-.004.242-.349 1.146-.246 1.267.174.037.186-.089.26-.19.462-.634.23-1.03.324-1.717.038-.27.47-1.86.398-1.932l.002-.001Zm.902.163-.738-.163c.053 1.29-1.105 2.517-.041 3.676-.027-.425-.18-.708-.104-1.166.06-.357 1.062-2.177.881-2.347h.002ZM4.59 33.227l6.73-.032c.085-.097.068-.215.078-.33.079-.862.12-3.779-.04-4.543-.19-.907-1.183-.68-1.877-.887-.487-.953.786-.582 1.294-.575a143.7 143.7 0 0 0 4.105 0c.386-.005 1.099-.307 1.18.285-.517.787-2.058.028-2.048 1.464l.01 11.517c.107.69.484.829 1.108.938.282.05.818-.099.92.311.175.693-1.187.353-1.5.348a94.511 94.511 0 0 0-3.615 0c-.324.005-1.324.248-1.519-.051-.258-.77.458-.535.928-.62.578-.106.954-.305 1.039-.926.23-1.7-.15-3.874 0-5.626l-.094-.272c-.19-.082-.388-.092-.591-.105-1.526-.1-3.99-.121-5.5 0-.2.017-.408.035-.574.163l-.019 5.906c.205 1.22 1.604.66 1.927.98.125.122.122.459-.034.557l-6.492-.018v-.548c.79-.211 1.802.032 1.95-1.04-.197-3.721.285-7.75.01-11.435-.103-1.369-.938-.96-1.96-1.275v-.552l6.485-.008c.515.766-.762.64-1.189.755-.306.082-.716.436-.716.756v4.861l.004.002ZM24.495 26.715c5.563-.535 10.675 3.699 8.975 9.516-1.927 6.594-11.46 7.726-15.059 1.892-3.055-4.952.51-10.874 6.084-11.408Zm.574.572c-7.3.357-5.776 14.553 1.04 14.027 6.437-.497 6.48-14.395-1.04-14.027ZM74.769 30c-.047.148-.364.163-.494.083-.149-.091-.542-1.051-.738-1.307-.846-1.09-3.352-1.247-4.632-1.108-.555.061-.656.344-.699.856-.089 1.07-.106 3.202 0 4.257.033.329.188.548.543.603.68.107 2.404.03 3.045-.225.54-.214.699-.538.942-1.023.124-.25.18-.839.52-.875.424-.044.3.85.288 1.192-.02.633-.164 1.41-.171 2.035-.004.324.184 1.958-.007 2.077-.584.363-.819-1.193-1.07-1.57a1.768 1.768 0 0 0-1.34-.787c-.34-.034-2.295-.048-2.497.042a.487.487 0 0 0-.253.402c.089 1.525-.104 3.152 0 4.666.072 1.03.36 1.482 1.439 1.588 1.917.188 3.412.052 4.502-1.64.203-.316.56-1.392.974-1.288.264.11.23.356.222.599-.023.594-.219 2.007-.347 2.598-.115.525-.432.594-.921.634-3.204.268-6.766-.415-10.007.002-.46.087-.78-.483-.347-.68.786-.356 1.748.217 1.87-1.16l-.01-11.516c-.175-1.277-1.525-.635-1.964-1.068-.278-.274 0-.596.37-.6 3.312-.043 6.676.11 10.006.07.162 0 .776-.173.776.118V30ZM45.522 27.406l-.067-.473c.38-.288.75-.08 1.15-.075 1.037.014 2.085.014 3.123 0 .339-.005.732-.228 1.012.13v.304c-.09.264-1.107.226-1.404.316-.503.152-.638.637-.694 1.107-.342 2.829.19 6.231-.02 9.13-.293 4.06-4.269 4.468-7.56 3.934-2.376-.385-3.985-1.68-4.17-4.179-.217-2.926.186-6.099-.019-9.05-.068-.467-.292-.836-.777-.942-.369-.08-1.474.055-1.242-.62.284-.358.675-.135 1.013-.13 1.53.02 3.07.019 4.598 0 .478-.007 1.425-.298.987.575-.724.254-1.732-.05-1.929.936.194 3.108-.278 6.567-.003 9.634.17 1.893 1.421 3.085 3.316 3.231 2.782.218 4.699-.662 4.885-3.634.15-2.403.166-6.027 0-8.422-.022-.322-.108-1.018-.292-1.261-.4-.526-1.352-.319-1.904-.513l-.003.002ZM79.306 27.945c-.838.836-.826 2.346-.028 3.199 1.67 1.784 6.152 1.808 6.548 5.239.559 4.829-4.423 6.65-8.327 4.95-.3-.13-.728-.305-.853-.621-.143-.365-.114-2.144-.075-2.62.02-.254.051-.766.32-.822.13-.028.261.075.326.175.167.26.289 1.066.485 1.476.557 1.154 1.844 2.311 3.173 2.395 1.416.088 2.968-.916 3.075-2.405.32-4.426-7.628-3.17-7.22-8.504.222-2.902 2.988-3.891 5.54-3.718.443.031 2.336.337 2.536.66.055.09.103.34.116.457.053.432.082 1.97.01 2.36-.076.414-.486.338-.7-.037-.352-.612-.376-1.336-.871-1.991-.866-1.147-3.06-1.181-4.056-.19l.001-.003ZM62.404 38.146l.44.06c.221.306-.293 2.764-.312 3.294l-.304.269c-3.154-.031-6.322-.1-9.477-.048-.304.005-1.321.3-1.246-.27.09-.7 1.719-.038 2.011-1.094.154-4.018.19-8.103-.019-12.119-.056-.31-.384-.56-.678-.63-.294-.07-1.72-.005-1.26-.636.264-.36.838-.12 1.193-.114 1.668.029 3.356-.094 5.006-.085.441.002.79.383.403.648-.685.472-1.809-.318-1.993 1.282.174 3.346-.262 6.975-.012 10.29.082 1.092.398 1.895 1.599 2.001 2.221.194 3.699-.945 4.65-2.846l-.001-.002ZM86 46.626v.817H58.617c.03-.268-.102-.623.123-.817H86ZM27.382 47.443H0v-.817h27.26c.225.194.092.549.122.817ZM44.884 44.992c.84.113 1.348.797 1.239 1.636-.062.465-.321.569-.535.928.632.453.373 1.21.487 1.807.041.213.34.322.244.613l-1.025-.08c-.331-.623.253-1.848-.734-1.964-.523-.061-1.149.048-1.683.002v2.042h-.82v-4.984c.883.085 1.973-.115 2.827 0Zm-.328.736c-.509-.072-1.155.052-1.681 0v1.47h1.845c.451 0 .747-.946.368-1.264-.064-.053-.45-.194-.532-.206ZM55.503 46.463h-.82c.143-1.033-1.605-1.295-2.087-.569-.627.945 1.675 1.08 2.213 1.3 1.509.619.933 2.54-.598 2.76-1.39.2-2.778-.247-2.725-1.859h.82c-.275 1.515 2.88 1.534 2.424.159-.15-.451-1.74-.623-2.22-.809-.616-.24-.927-.654-.853-1.343.206-1.937 4.1-1.758 3.849.36l-.003.001ZM38.192 45.002l1.815 4.972-.976-.008-.427-1.37h-1.869l-.456 1.3-.945.078 1.896-4.971h.962Zm.094 2.85c-.159-.446-.295-1.011-.488-1.433-.038-.082-.05-.193-.166-.201l-.574 1.634h1.23-.002ZM31.48 48.015v1.961h-.902v-4.984h2.664c.082 0 .54.196.642.26.806.501.769 1.875.014 2.436-.564.42-1.72.285-2.418.327Zm0-.817h1.681c.426 0 .607-.89.252-1.23a2.627 2.627 0 0 0-.496-.24h-1.435v1.47h-.002ZM71.3 25.687a.26.26 0 0 1-.178.073l-4.776-2.727-.336-.316c.09-.431.458-.71.763-.991l4.598 3.49c.192.105.051.364-.072.47ZM49.435 44.992h-.902v4.984h.902v-4.984ZM53.7 2.507a4.041 4.041 0 0 0-.575 0c.102-.04.12-.092.287-.092.168 0 .184.053.287.092Z"/><path d="M53.125 2.507c-.026.009-.22.32-.233.387-.114.54.335.743.807.675-.962.383-1.218-.803-.574-1.062ZM53.7 3.57c.31-.2.291-.957 0-1.063a.573.573 0 0 1 0 1.062ZM45.828 3.324c.13.13-.114.375-.244.245-.13-.129.114-.374.244-.245Z"/><path d="m53.608 2.677.09.729-.368-.327-.123.327v-.735l.401.006Zm-.075.075c-.13-.129-.376.114-.244.245.132.132.376-.114.244-.245Z"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h86v50H0z"/></clipPath></defs></svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                  </a>
+    </section>
+
+    
+              <!-- BEGIN @components//ui/footer/footer-separator.twig -->
+              <div class="w-full h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/footer/footer-separator.twig -->
+            
+    
+    <section class="footer__middle py-9 l:py-20">
+      <div class="flex flex-col l:flex-row items-stretch justify-between gap-8">
+        
+        <div class="footer__middle-newsletter w-auto l:max-w-xl flex flex-col justify-between space-y-6">
+          <h2 class="font-serif text-2xl l:text-4xl uppercase leading-none text-white text-center l:text-left">
+            Inspirez-vous avec nos tendances
+          </h2>
+          <form class="w-full max-w-4xl mx-auto relative">
+            <div class="w-full relative flex items-center justify-between rounded-lg">
+              <input class="flex-1 text-white bg-white/10 pl-8 pr-16 l:pr-40 py-4 l:py-6 rounded-lg  focus:ring-0  focus:ring-brown focus:outline-none placeholder:text-white/50 search-cancel:hidden"
+                type="search"
+                placeholder="Votre adresse email" />
+              <button type="submit"
+                title="Fermer la recherche"
+                class="px-3 py-2.5 rounded absolute right-4 text-white hover:bg-white hover:text-purple before:content-[''] before:absolute before:-left-4 before:inset-y-2 before:w-px before:bg-white">
+                <span class="text-sm uppercase font-medium block">Valider</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        
+        <div class="footer__middle-infos flex flex-col w-full l:w-1/2">
+          <h2 class="block font-serif text-2xl l:text-4xl uppercase leading-none text-white text-center l:text-left">
+            Coordonnées
+          </h2>
+
+          
+          <div class="flex flex-col l:flex-row items-center gap-4 -space-y-4 l:space-y-0">
+            
+            <div class="w-full flex-1">
+                            
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-xs font-medium">
+      Houles Administratif
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+                    <address class="not-italic pb-6 l:pb-0">
+                  <p>2 chemin de la Coudrette <br />77123 Noisy-sur-École</p>
+                  <div class="flex items-center gap-2">
+                    
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="w-5 h-5 icon icon--icon-mobile">
+        <svg viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 15.6489H10.0083M6.66667 18.1489H13.3333C14.2538 18.1489 15 17.4027 15 16.4823V4.81559C15 3.89512 14.2538 3.14893 13.3333 3.14893H6.66667C5.74619 3.14893 5 3.89512 5 4.81559V16.4823C5 17.4027 5.74619 18.1489 6.66667 18.1489Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                <a href="tel:0160396200" class="hover:underline">01 60 39 62 00</a>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="w-5 h-5 icon icon--icon-mail">
+        <svg viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.5 7.31543L9.0755 11.6991C9.63533 12.0723 10.3647 12.0723 10.9245 11.6991L17.5 7.31543M4.16667 16.4821H15.8333C16.7538 16.4821 17.5 15.7359 17.5 14.8154V6.4821C17.5 5.56162 16.7538 4.81543 15.8333 4.81543H4.16667C3.24619 4.81543 2.5 5.56162 2.5 6.4821V14.8154C2.5 15.7359 3.24619 16.4821 4.16667 16.4821Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                <a href="mailto:info@houles.com" class="hover:underline">info@houles.com</a>
+                  </div>
+                </address>
+              
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                        </div>
+
+            
+            <div class="w-full flex-1">
+                            
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-xs font-medium">
+      Houles Showroom
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+                    <address class="not-italic pb-6 l:pb-0">
+                  <p>2 chemin de la Coudrette <br />77123 Noisy-sur-École</p>
+                  <div class="flex items-center gap-2">
+                    
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="w-5 h-5 icon icon--icon-mobile">
+        <svg viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 15.6489H10.0083M6.66667 18.1489H13.3333C14.2538 18.1489 15 17.4027 15 16.4823V4.81559C15 3.89512 14.2538 3.14893 13.3333 3.14893H6.66667C5.74619 3.14893 5 3.89512 5 4.81559V16.4823C5 17.4027 5.74619 18.1489 6.66667 18.1489Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                <a href="tel:0160396200" class="hover:underline">01 60 39 62 00</a>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="w-5 h-5 icon icon--icon-mail">
+        <svg viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.5 7.31543L9.0755 11.6991C9.63533 12.0723 10.3647 12.0723 10.9245 11.6991L17.5 7.31543M4.16667 16.4821H15.8333C16.7538 16.4821 17.5 15.7359 17.5 14.8154V6.4821C17.5 5.56162 16.7538 4.81543 15.8333 4.81543H4.16667C3.24619 4.81543 2.5 5.56162 2.5 6.4821V14.8154C2.5 15.7359 3.24619 16.4821 4.16667 16.4821Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                                <a href="mailto:showroom.ruedumail@houles.com" class="hover:underline">
+                      showroom.ruedumail@houles.com
+                    </a>
+                  </div>
+                </address>
+              
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                        </div>
+
+            
+            <div class="w-fit flex-0 pt-7 l:pt-0">
+              
+              <!-- BEGIN @components//button.twig -->
+              
+
+
+
+
+
+
+
+
+
+<a href="/contact" class="btn btn--invert btn--link">
+                                  <span>Nous écrire</span>
+            
+</a>
+              <!-- END @components//button.twig -->
+                        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+              <!-- BEGIN @components//ui/footer/footer-separator.twig -->
+              <div class="w-full h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/footer/footer-separator.twig -->
+            
+    
+    <section class="footer__bottom py-0 l:py-20 flex flex-col l:flex-row l:gap-6">
+      
+                      <div class="w-full flex-1">
+          
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-lg font-serif">
+      Passementerie
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+              <ul class="pb-6 l:pb-0 space-y-2.5">
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Collections
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Catégories
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Styliser votre passementerie
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Fins de série
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Catalogue
+                </a>
+              </li>
+                      </ul>
+        
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                    </div>
+                      <div class="w-full flex-1">
+          
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-lg font-serif">
+      tringlerie
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+              <ul class="pb-6 l:pb-0 space-y-2.5">
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Collections
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Catégories
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Fins de série
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Catalogue
+                </a>
+              </li>
+                      </ul>
+        
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                    </div>
+                      <div class="w-full flex-1">
+          
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-lg font-serif">
+      Tissus
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+              <ul class="pb-6 l:pb-0 space-y-2.5">
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Collections
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Catégories
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Fins de série
+                </a>
+              </li>
+                      </ul>
+        
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                    </div>
+                      <div class="w-full flex-1">
+          
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-lg font-serif">
+      fournitures
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+              <ul class="pb-6 l:pb-0 space-y-2.5">
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Catégories
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Fins de série
+                </a>
+              </li>
+                      </ul>
+        
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                    </div>
+                      <div class="w-full flex-1">
+          
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-lg font-serif">
+      la maison houlès
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+              <ul class="pb-6 l:pb-0 space-y-2.5">
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  A Propos
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Projets sur mesure
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Actualies
+                </a>
+              </li>
+                      </ul>
+        
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                    </div>
+                      <div class="w-full flex-1">
+          
+              <!-- BEGIN @components//ui/accordion-item-footer.twig -->
+                
+<div data-component="AccordionItem">
+  <button data-ref="accordionButton" class="w-full flex justify-between items-center tracking-wide">
+    <span class="group py-6 w-full cursor-pointer uppercase text-brown-light text-left text-lg font-serif">
+      Nous trouver
+    </span>
+
+    
+    <div data-ref="accordionButtonIcon"
+      class="accordion-button-icon l:hidden w-6 h-6 relative transition-transform duration-500">
+      <span class="accordion-button-icon-line absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white"></span>
+      <span class="accordion-button-icon-line-2 absolute rotate-90 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 block w-4 h-px bg-white transition-all"></span>
+    </div>
+  </button>
+  <div data-ref="accordionContent"
+    class="max-h-0 l:max-h-none overflow-hidden transition-all duration-300 ease-in-out group-[.is-active]:max-h-screen">
+              <ul class="pb-6 l:pb-0 space-y-2.5">
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Showroom
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Point de vents
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Presse
+                </a>
+              </li>
+                          <li>
+                <a href="#" class="block hover:underline max-w-36 leading-tight">
+                  Contact
+                </a>
+              </li>
+                      </ul>
+        
+  </div>
+</div>
+<div class="w-full l:hidden h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/accordion-item-footer.twig -->
+                    </div>
+          </section>
+
+    
+              <!-- BEGIN @components//ui/footer/footer-separator.twig -->
+              <div class="w-full h-px bg-gradient-to-r from-purple-light via-white to-purple-light"></div>
+
+              <!-- END @components//ui/footer/footer-separator.twig -->
+            
+    
+    <section class="footer__legal py-8">
+      <div class="flex flex-col l:flex-row items-center justify-between relative space-y-10 l:space-y-0">
+        <div class="w-full flex items-center justify-between gap-6">
+          <nav data-component="Menu" class="relative inline-block l:hidden h-4 leading-none">
+            <button data-component="MenuBtn" class="text-xs uppercase font-medium text-white">
+              Langue et pays
+            </button>
+            <div data-component="MenuList"
+              data-option-enter-from="transform scale-95 opacity-0 pointer-events-none"
+              data-option-enter-active="transition duration-200 ease-out-expo"
+              data-option-leave-active="transition duration-200 ease-out-expo"
+              data-option-leave-to="transform scale-95 opacity-0 pointer-events-none"
+              class="z-10 w-80 absolute bottom-full mb-4 left-0 origin-top-left transform scale-95 opacity-0 pointer-events-none p-4 l:p-8 bg-white text-purple ring-1 ring-purple rounded-lg">
+              
+              <!-- BEGIN @components//ui/header/header-country-lang.twig -->
+              <form class="flex flex-col gap-4 m:gap-6">
+  
+              <!-- BEGIN @components//select-countries.twig -->
+              
+
+              <!-- BEGIN @components//select-choices.twig -->
+              
+
+
+<div  class="s:col-span-1 flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+      <label  class="text-sm leading-none font-medium uppercase text-purple" for="country-1823733569">Pays *</label>
+        <select data-search="true"
+    class="block w-full font-sans font-medium text-sm leading-6 border border-purple !rounded-lg bg-transparent text-purple !py-4 !px-6 focus-visible:bg-white appearance-none"
+    name="country"
+    data-component="ChoicesSelect">
+                  <option data-custom-html="<span class='fflag fflag-AT ff-sm'></span> Österreich"
+          value="AT"
+          >
+          Österreich
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-GB ff-sm'></span> Great Britain"
+          value="GB"
+          >
+          Great Britain
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-BE ff-sm'></span> België / Belgique / Belgien"
+          value="BE"
+          >
+          België / Belgique / Belgien
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-BG ff-sm'></span> България"
+          value="BG"
+          >
+          България
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-HR ff-sm'></span> Hrvatska"
+          value="HR"
+          >
+          Hrvatska
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-CY ff-sm'></span> Κύπρος"
+          value="CY"
+          >
+          Κύπρος
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-CZ ff-sm'></span> Česká republika"
+          value="CZ"
+          >
+          Česká republika
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-DK ff-sm'></span> Danmark"
+          value="DK"
+          >
+          Danmark
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-EE ff-sm'></span> Eesti"
+          value="EE"
+          >
+          Eesti
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-FI ff-sm'></span> Suomi"
+          value="FI"
+          >
+          Suomi
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-FR ff-sm'></span> France"
+          value="FR"
+          selected>
+          France
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-DE ff-sm'></span> Deutschland"
+          value="DE"
+          >
+          Deutschland
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-GR ff-sm'></span> Ελλάδα"
+          value="GR"
+          >
+          Ελλάδα
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-HU ff-sm'></span> Magyarország"
+          value="HU"
+          >
+          Magyarország
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-IE ff-sm'></span> Éire"
+          value="IE"
+          >
+          Éire
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-IT ff-sm'></span> Italia"
+          value="IT"
+          >
+          Italia
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LV ff-sm'></span> Latvija"
+          value="LV"
+          >
+          Latvija
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LT ff-sm'></span> Lietuva"
+          value="LT"
+          >
+          Lietuva
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-LU ff-sm'></span> Lëtzebuerg"
+          value="LU"
+          >
+          Lëtzebuerg
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-MT ff-sm'></span> Malta"
+          value="MT"
+          >
+          Malta
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-NL ff-sm'></span> Nederland"
+          value="NL"
+          >
+          Nederland
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-PL ff-sm'></span> Polska"
+          value="PL"
+          >
+          Polska
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-PT ff-sm'></span> Portugal"
+          value="PT"
+          >
+          Portugal
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-RO ff-sm'></span> România"
+          value="RO"
+          >
+          România
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SK ff-sm'></span> Slovensko"
+          value="SK"
+          >
+          Slovensko
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SI ff-sm'></span> Slovenija"
+          value="SI"
+          >
+          Slovenija
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-ES ff-sm'></span> España"
+          value="ES"
+          >
+          España
+        </option>
+                        <option data-custom-html="<span class='fflag fflag-SE ff-sm'></span> Sverige"
+          value="SE"
+          >
+          Sverige
+        </option>
+            </select>
+  </div>
+
+              <!-- END @components//select-choices.twig -->
+            
+              <!-- END @components//select-countries.twig -->
+              
+              <!-- BEGIN @components//select-choices.twig -->
+              
+
+
+<div  class="flex flex-col items-start relative flex-col gap-2 s:gap-3 has-not-tooltip-modal">
+      <label  class="text-sm leading-none font-medium uppercase text-purple" for="language-157249633">Langue</label>
+        <select data-search="false"
+    class="block w-full font-sans font-medium text-sm leading-6 border border-purple !rounded-lg bg-transparent text-purple !py-4 !px-6 focus-visible:bg-white appearance-none"
+    name="language"
+    data-component="ChoicesSelect">
+                  <option value="fr" >
+          Français
+        </option>
+                        <option value="en" >
+          English
+        </option>
+                        <option value="es" >
+          Español
+        </option>
+                        <option value="it" >
+          Italiano
+        </option>
+            </select>
+  </div>
+
+              <!-- END @components//select-choices.twig -->
+              
+              <!-- BEGIN @components//button.twig -->
+              
+
+
+
+
+
+
+
+
+
+<button type="submit" class="btn ">
+                                  <span>Appliquer</span>
+            
+</button>
+              <!-- END @components//button.twig -->
+            </form>
+
+              <!-- END @components//ui/header/header-country-lang.twig -->
+                        </div>
+          </nav>
+
+          
+          <ul class="flex items-center gap-4 l:gap-8">
+                          <li>
+                <a href="#">
+                  
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block w-4 h-4 flex items-center [&amp;_svg]:w-full [&amp;_svg]:h-full icon icon--icon-instagram">
+        <svg viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.76953 4.82471C11.2305 4.82471 13.2617 6.85596 13.2617 9.31689C13.2617 11.8169 11.2305 13.8091 8.76953 13.8091C6.26953 13.8091 4.27734 11.8169 4.27734 9.31689C4.27734 6.85596 6.26953 4.82471 8.76953 4.82471ZM8.76953 12.2466C10.3711 12.2466 11.6602 10.9575 11.6602 9.31689C11.6602 7.71533 10.3711 6.42627 8.76953 6.42627C7.12891 6.42627 5.83984 7.71533 5.83984 9.31689C5.83984 10.9575 7.16797 12.2466 8.76953 12.2466ZM14.4727 4.66846C14.4727 5.25439 14.0039 5.72314 13.418 5.72314C12.832 5.72314 12.3633 5.25439 12.3633 4.66846C12.3633 4.08252 12.832 3.61377 13.418 3.61377C14.0039 3.61377 14.4727 4.08252 14.4727 4.66846ZM17.4414 5.72314C17.5195 7.16846 17.5195 11.5044 17.4414 12.9497C17.3633 14.356 17.0508 15.5669 16.0352 16.6216C15.0195 17.6372 13.7695 17.9497 12.3633 18.0278C10.918 18.106 6.58203 18.106 5.13672 18.0278C3.73047 17.9497 2.51953 17.6372 1.46484 16.6216C0.449219 15.5669 0.136719 14.356 0.0585938 12.9497C-0.0195312 11.5044 -0.0195312 7.16846 0.0585938 5.72314C0.136719 4.31689 0.449219 3.06689 1.46484 2.05127C2.51953 1.03564 3.73047 0.723145 5.13672 0.64502C6.58203 0.566895 10.918 0.566895 12.3633 0.64502C13.7695 0.723145 15.0195 1.03564 16.0352 2.05127C17.0508 3.06689 17.3633 4.31689 17.4414 5.72314ZM15.5664 14.4731C16.0352 13.3403 15.918 10.606 15.918 9.31689C15.918 8.06689 16.0352 5.33252 15.5664 4.16064C15.2539 3.41846 14.668 2.79346 13.9258 2.52002C12.7539 2.05127 10.0195 2.16846 8.76953 2.16846C7.48047 2.16846 4.74609 2.05127 3.61328 2.52002C2.83203 2.83252 2.24609 3.41846 1.93359 4.16064C1.46484 5.33252 1.58203 8.06689 1.58203 9.31689C1.58203 10.606 1.46484 13.3403 1.93359 14.4731C2.24609 15.2544 2.83203 15.8403 3.61328 16.1528C4.74609 16.6216 7.48047 16.5044 8.76953 16.5044C10.0195 16.5044 12.7539 16.6216 13.9258 16.1528C14.668 15.8403 15.293 15.2544 15.5664 14.4731Z" fill="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                            </a>
+              </li>
+                          <li>
+                <a href="#">
+                  
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block w-4 h-4 flex items-center [&amp;_svg]:w-full [&amp;_svg]:h-full icon icon--icon-pinterest">
+        <svg viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.875 10.3364C19.875 15.688 15.5391 20.0239 10.1875 20.0239C9.17188 20.0239 8.19531 19.9067 7.29688 19.5942C7.6875 18.9692 8.27344 17.9146 8.50781 17.0552C8.625 16.6255 9.09375 14.7505 9.09375 14.7505C9.40625 15.3755 10.3438 15.8833 11.3203 15.8833C14.25 15.8833 16.3594 13.188 16.3594 9.86768C16.3594 6.66455 13.7422 4.24268 10.3828 4.24268C6.20312 4.24268 3.97656 7.05518 3.97656 10.1021C3.97656 11.5474 4.71875 13.3052 5.92969 13.8911C6.125 13.9692 6.24219 13.9302 6.28125 13.7349C6.28125 13.6177 6.47656 12.9536 6.55469 12.6411C6.55469 12.563 6.55469 12.4458 6.47656 12.3677C6.08594 11.8989 5.77344 11.0005 5.77344 10.1411C5.77344 8.03174 7.375 5.96143 10.1484 5.96143C12.4922 5.96143 14.1719 7.56299 14.1719 9.90674C14.1719 12.5239 12.8438 14.3208 11.125 14.3208C10.1875 14.3208 9.48438 13.5396 9.67969 12.6021C9.95312 11.4302 10.5 10.1802 10.5 9.35986C10.5 8.61768 10.1094 7.99268 9.28906 7.99268C8.3125 7.99268 7.53125 9.0083 7.53125 10.3364C7.53125 11.1958 7.80469 11.7817 7.80469 11.7817C7.80469 11.7817 6.86719 15.8442 6.67188 16.5864C6.47656 17.4458 6.55469 18.6177 6.63281 19.3599C3.03906 17.9536 0.5 14.4771 0.5 10.3364C0.5 4.98486 4.83594 0.648926 10.1875 0.648926C15.5391 0.648926 19.875 4.98486 19.875 10.3364Z" fill="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                            </a>
+              </li>
+                          <li>
+                <a href="#">
+                  
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block w-4 h-4 flex items-center [&amp;_svg]:w-full [&amp;_svg]:h-full icon icon--icon-facebook">
+        <svg viewBox="0 0 11 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.91016 10.4614H7.27344V18.3364H3.75781V10.4614H0.875V7.22705H3.75781V4.73096C3.75781 1.91846 5.44531 0.336426 8.01172 0.336426C9.24219 0.336426 10.543 0.58252 10.543 0.58252V3.35986H9.10156C7.69531 3.35986 7.27344 4.20361 7.27344 5.11768V7.22705H10.4023L9.91016 10.4614Z" fill="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                            </a>
+              </li>
+                          <li>
+                <a href="#">
+                  
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block w-4 h-4 flex items-center [&amp;_svg]:w-full [&amp;_svg]:h-full icon icon--icon-linkedin">
+        <svg viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.05859 16.1938H0.789062V5.68213H4.05859V16.1938ZM2.40625 4.27588C1.38672 4.27588 0.542969 3.39697 0.542969 2.34229C0.542969 1.32275 1.38672 0.479004 2.40625 0.479004C3.46094 0.479004 4.30469 1.32275 4.30469 2.34229C4.30469 3.39697 3.46094 4.27588 2.40625 4.27588ZM16.2578 16.1938H13.0234V11.0962C13.0234 9.86572 12.9883 8.31885 11.3008 8.31885C9.61328 8.31885 9.36719 9.61963 9.36719 10.9907V16.1938H6.09766V5.68213H9.22656V7.12354H9.26172C9.71875 6.31494 10.7734 5.43604 12.3555 5.43604C15.6602 5.43604 16.293 7.61572 16.293 10.4282V16.1938H16.2578Z" fill="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                            </a>
+              </li>
+                          <li>
+                <a href="#">
+                  
+              <!-- BEGIN @ui//Icon/Icon.twig -->
+              
+
+  <span  class="block w-4 h-4 flex items-center [&amp;_svg]:w-full [&amp;_svg]:h-full icon icon--icon-youtube">
+        <svg viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.1914 3.21924C21.6602 4.85986 21.6602 8.37549 21.6602 8.37549C21.6602 8.37549 21.6602 11.8521 21.1914 13.5317C20.957 14.4692 20.2148 15.1724 19.3164 15.4067C17.6367 15.8364 10.9961 15.8364 10.9961 15.8364C10.9961 15.8364 4.31641 15.8364 2.63672 15.4067C1.73828 15.1724 0.996094 14.4692 0.761719 13.5317C0.292969 11.8521 0.292969 8.37549 0.292969 8.37549C0.292969 8.37549 0.292969 4.85986 0.761719 3.21924C0.996094 2.28174 1.73828 1.53955 2.63672 1.30518C4.31641 0.836426 10.9961 0.836426 10.9961 0.836426C10.9961 0.836426 17.6367 0.836426 19.3164 1.30518C20.2148 1.53955 20.957 2.28174 21.1914 3.21924ZM8.80859 11.5396L14.3555 8.37549L8.80859 5.21143V11.5396Z" fill="currentColor"/>
+</svg>
+
+  
+  </span>
+
+              <!-- END @ui//Icon/Icon.twig -->
+                            </a>
+              </li>
+                      </ul>
+        </div>
+
+        
+        <ul class="flex flex-col l:flex-row items-center gap-6 shrink-0">
+                      <li>
+              <a class="text-sm opacity-50 hover:opacity-100 leading-tight" href="#">
+                Mentions légales
+              </a>
+            </li>
+                      <li>
+              <a class="text-sm opacity-50 hover:opacity-100 leading-tight" href="#">
+                Conditions générales de vente
+              </a>
+            </li>
+                      <li>
+              <a class="text-sm opacity-50 hover:opacity-100 leading-tight" href="#">
+                Politique de confidentialité
+              </a>
+            </li>
+                      <li>
+              <a class="text-sm opacity-50 hover:opacity-100 leading-tight" href="#">
+                Réalisation Studio Meta
+              </a>
+            </li>
+                  </ul>
+      </div>
+    </section>
+  </div>
+</footer>
+
+              <!-- END @components//ui/footer/footer.twig -->
+                  <script src="/manifest.js"></script><script src="/vendors.js"></script><script src="/js/app.js"></script><script src="/css/app.js"></script></body>
+</html>
+
+              <!-- END @layouts//default.twig -->
+            

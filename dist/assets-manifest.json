@@ -1,0 +1,76 @@
+{
+  "activation/index.html": "activation/index.html",
+  "actualites/index.html": "actualites/index.html",
+  "actualites/post/index.html": "actualites/post/index.html",
+  "checkout/1-panier.html": "checkout/1-panier.html",
+  "checkout/2-livraison.html": "checkout/2-livraison.html",
+  "checkout/3-paiement.html": "checkout/3-paiement.html",
+  "checkout/4-validation.html": "checkout/4-validation.html",
+  "cms/page/index.html": "cms/page/index.html",
+  "contact/index.html": "contact/index.html",
+  "css/app.js": "css/app.js",
+  "entrypoints": {
+    "js/app": {
+      "assets": {
+        "js": [
+          "manifest.js",
+          "vendors.js",
+          "js/app.js"
+        ],
+        "css": [
+          "vendors.css"
+        ]
+      }
+    },
+    "css/app": {
+      "assets": {
+        "js": [
+          "manifest.js",
+          "vendors.js",
+          "css/app.js"
+        ],
+        "css": [
+          "vendors.css",
+          "styles.css"
+        ]
+      }
+    }
+  },
+  "espace-pro/compte/commandes-et-devis/5625191/index.html": "espace-pro/compte/commandes-et-devis/5625191/index.html",
+  "espace-pro/compte/commandes-et-devis/index.html": "espace-pro/compte/commandes-et-devis/index.html",
+  "espace-pro/compte/commandes-et-devis/regler-facture/index.html": "espace-pro/compte/commandes-et-devis/regler-facture/index.html",
+  "espace-pro/compte/index.html": "espace-pro/compte/index.html",
+  "espace-pro/compte/infos/index.html": "espace-pro/compte/infos/index.html",
+  "espace-pro/compte/paramètres/index.html": "espace-pro/compte/paramètres/index.html",
+  "espace-pro/documents/index.html": "espace-pro/documents/index.html",
+  "espace-pro/index.html": "espace-pro/index.html",
+  "espace-pro/liste-envies/index.html": "espace-pro/liste-envies/index.html",
+  "espace-pro/mot-de-passe-oublie/index.html": "espace-pro/mot-de-passe-oublie/index.html",
+  "espace-pro/projets-svp/index.html": "espace-pro/projets-svp/index.html",
+  "fonts/PPAcma-Book.woff": "fonts/PPAcma-Book.woff",
+  "fonts/PPAcma-Book.woff2": "fonts/PPAcma-Book.woff2",
+  "fonts/PPNeueMontreal-Book.woff": "fonts/PPNeueMontreal-Book.woff",
+  "fonts/PPNeueMontreal-Book.woff2": "fonts/PPNeueMontreal-Book.woff2",
+  "fonts/PPNeueMontreal-Medium.woff": "fonts/PPNeueMontreal-Medium.woff",
+  "fonts/PPNeueMontreal-Medium.woff2": "fonts/PPNeueMontreal-Medium.woff2",
+  "homepage/index.html": "homepage/index.html",
+  "img/flags.webp": "img/flags.webp",
+  "img/flags@2x.webp": "img/flags@2x.webp",
+  "index.html": "index.html",
+  "inscription/index.html": "inscription/index.html",
+  "js/app.js": "js/app.js",
+  "manifest.js": "manifest.js",
+  "points-de-vente/index.html": "points-de-vente/index.html",
+  "shop/c/produit-svp.html": "shop/c/produit-svp.html",
+  "shop/categorie.html": "shop/categorie.html",
+  "shop/collection-svp.html": "shop/collection-svp.html",
+  "shop/collection.html": "shop/collection.html",
+  "shop/collection2.html": "shop/collection2.html",
+  "shop/produit1.html": "shop/produit1.html",
+  "shop/produit2.html": "shop/produit2.html",
+  "shop/resultats-recherche.html": "shop/resultats-recherche.html",
+  "styles.css": "styles.css",
+  "vendors-node_modules_intl-tel-input_build_js_utils_js.js": "vendors-node_modules_intl-tel-input_build_js_utils_js.js",
+  "vendors.css": "vendors.css",
+  "vendors.js": "vendors.js"
+}
